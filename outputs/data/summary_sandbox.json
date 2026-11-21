@@ -1,0 +1,39 @@
+{
+ "profile": "sandbox",
+ "files": 872,
+ "assigned": 804,
+ "missing_sources": [],
+ "duplicates_removed": 68,
+ "duplicate_groups": 68,
+ "jpeg_origin": 628,
+ "jpeg_reduced_by_2": 128,
+ "per_split": {
+  "test": 506,
+  "validation": 128,
+  "train": 120,
+  "optimisation": 50
+ },
+ "per_split_source": {
+  "optimisation/bsds500_train": 20,
+  "optimisation/coco128": 20,
+  "optimisation/kodak": 10,
+  "test/bsds500_test": 200,
+  "test/bsds500_train": 80,
+  "test/bsds500_val": 32,
+  "test/coco128": 80,
+  "test/kodak": 14,
+  "test/urban100": 100,
+  "train/cbsd68": 68,
+  "train/mcmaster": 18,
+  "train/set14": 14,
+  "train/val20": 20,
+  "validation/bsds500_train": 100,
+  "validation/coco128": 28
+ },
+ "megapixels": {
+  "min": 0.03488,
+  "median": 0.154401,
+  "max": 0.41472
+ },
+ "shared_groups_between_splits": 0
+}

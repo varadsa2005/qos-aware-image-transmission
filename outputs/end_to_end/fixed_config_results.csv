@@ -1,0 +1,4 @@
+scenario,q,r,enhancement,compressed_bytes,compression_ms,network_latency_ms,goodput_mbps,retransmissions,residual_loss,transfer_complete,byte_identical,enhancement_ms,final_ssim,final_psnr,jpeg_hash_matches,enhanced_image
+good,70,0.75,hybrid,17325,8.744208025746047,354.812,0.3906,0,0.0,True,True,99.92195898666978,0.9123522528624372,29.916470330242838,True,outputs/end_to_end/enhanced_good.png
+moderate,70,0.75,hybrid,17325,1.9823330221697688,2774.06,0.05,2,0.0,True,True,18.12995894579217,0.9123522528624372,29.916470330242838,True,outputs/end_to_end/enhanced_moderate.png
+poor,70,0.75,hybrid,17325,2.105791005305946,4696.24,0.0295,2,0.0,True,True,17.19387498451397,0.9123522528624372,29.916470330242838,True,outputs/end_to_end/enhanced_poor.png

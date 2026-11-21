@@ -1,0 +1,115 @@
+{
+ "unit_costs_s": {
+  "coco": {
+   "per_setting_all_receivers": 0.183,
+   "per_image_full": 2.2,
+   "per_image_reduced": 1.14
+  },
+  "kodak": {
+   "per_setting_all_receivers": 0.253,
+   "per_image_full": 3.03,
+   "per_image_reduced": 1.63
+  },
+  "2k": {
+   "per_setting_all_receivers": 2.171,
+   "per_image_full": 26.05,
+   "per_image_reduced": 15.26
+  }
+ },
+ "splits": {
+  "optimisation (tuning cache, 432 settings each)": {
+   "parts": {
+    "Kodak (existing cache)": 10,
+    "COCO train2017": 150,
+    "LSDIR train": 50
+   },
+   "images": 210,
+   "cpu_h_full": 5.4,
+   "cpu_h_reduced": 5.4,
+   "wall_h_2_workers": 2.7,
+   "wall_h_8_workers": 0.7
+  },
+  "validation": {
+   "parts": {
+    "COCO train2017": 800,
+    "LSDIR train": 100,
+    "CLIC validation": 102
+   },
+   "images": 1002,
+   "cpu_h_full": 2.0,
+   "cpu_h_reduced": 1.1,
+   "wall_h_2_workers": 1.0,
+   "wall_h_8_workers": 0.2
+  },
+  "test stage 1 (initial)": {
+   "parts": {
+    "COCO val2017": 5000,
+    "DIV2K validation": 100,
+    "CLIC test": 428,
+    "Kodak test (6 + 8 unused)": 14
+   },
+   "images": 5542,
+   "cpu_h_full": 6.9,
+   "cpu_h_reduced": 3.8,
+   "wall_h_2_workers": 3.4,
+   "wall_h_8_workers": 0.9,
+   "cumulative_test_images": 5542,
+   "result_rows": 199512,
+   "cumulative_test_cpu_h_full": 6.9
+  },
+  "test stage 2 (extended)": {
+   "parts": {
+    "COCO test2017": 10000,
+    "LSDIR train, unseen": 1000
+   },
+   "images": 11000,
+   "cpu_h_full": 13.3,
+   "cpu_h_reduced": 7.4,
+   "wall_h_2_workers": 6.7,
+   "wall_h_8_workers": 1.7,
+   "cumulative_test_images": 16542,
+   "result_rows": 396000,
+   "cumulative_test_cpu_h_full": 20.2
+  },
+  "test stage 3 (50k probe)": {
+   "parts": {
+    "COCO train2017, unseen": 35000
+   },
+   "images": 35000,
+   "cpu_h_full": 21.4,
+   "cpu_h_reduced": 11.0,
+   "wall_h_2_workers": 10.7,
+   "wall_h_8_workers": 2.7,
+   "cumulative_test_images": 51542,
+   "result_rows": 1260000,
+   "cumulative_test_cpu_h_full": 41.6
+  }
+ },
+ "ns3_tables": {
+  "runs": 864000,
+  "s_per_run": 0.0228,
+  "cpu_h": 5.5,
+  "cpu_h_budget_2x": 10.9
+ },
+ "ns3_validation": {
+  "runs": 90000,
+  "cpu_h": 0.6
+ },
+ "partial_delivery_study": {
+  "repairs": 36000,
+  "cpu_h": 1.3
+ },
+ "level2_optimiser_study": {
+  "evaluations": 12000,
+  "s_per_evaluation_uncached": 7.8,
+  "cpu_h_uncached": 26.1
+ },
+ "memory_peak_gb_per_worker_2k": 1.02,
+ "full_2k_50000_images_cpu_h": 362.0,
+ "level2_grid_per_network": {
+  "settings": 10368,
+  "cpu_h": 22.5
+ },
+ "nsga2_4880_level2_cpu_h_per_network": 10.6,
+ "qlognehvi_200_eval_cpu_min": 26.0
+}

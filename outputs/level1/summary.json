@@ -1,0 +1,1247 @@
+{
+ "images": 50,
+ "image_ids": [
+  "kodak/kodim07",
+  "kodak/kodim08",
+  "kodak/kodim10",
+  "kodak/kodim11",
+  "kodak/kodim16",
+  "kodak/kodim17",
+  "kodak/kodim18",
+  "kodak/kodim19",
+  "kodak/kodim20",
+  "kodak/kodim24",
+  "bsds500_train/104022",
+  "bsds500_train/105019",
+  "bsds500_train/112082",
+  "bsds500_train/113044",
+  "bsds500_train/147062",
+  "bsds500_train/153077",
+  "bsds500_train/161062",
+  "bsds500_train/166081",
+  "bsds500_train/207056",
+  "bsds500_train/225017",
+  "bsds500_train/23084",
+  "bsds500_train/236017",
+  "bsds500_train/249061",
+  "bsds500_train/299091",
+  "bsds500_train/35070",
+  "bsds500_train/372047",
+  "bsds500_train/376020",
+  "bsds500_train/388016",
+  "bsds500_train/59078",
+  "bsds500_train/90076",
+  "coco128/000000000071",
+  "coco128/000000000072",
+  "coco128/000000000089",
+  "coco128/000000000092",
+  "coco128/000000000164",
+  "coco128/000000000263",
+  "coco128/000000000294",
+  "coco128/000000000308",
+  "coco128/000000000321",
+  "coco128/000000000384",
+  "coco128/000000000397",
+  "coco128/000000000443",
+  "coco128/000000000446",
+  "coco128/000000000502",
+  "coco128/000000000532",
+  "coco128/000000000544",
+  "coco128/000000000597",
+  "coco128/000000000599",
+  "coco128/000000000605",
+  "coco128/000000000641"
+ ],
+ "networks": {
+  "good": {
+   "role": "optimise",
+   "settings": 99144,
+   "front_points": 501,
+   "exact_seconds": 0.44,
+   "s0": {
+    "setting": {
+     "q": 90,
+     "r": 1.0,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.9689592188037914,
+    "t95_ms": 1726.206097880027,
+    "wire_bpp": 2.8457037734049346,
+    "p_ok": 1.0,
+    "ssim_if_delivered": 0.9689592188037914
+   },
+   "s0_vs_front": {
+    "dominated": false,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 90,
+     "r": 1.0,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 24,
+     "retries": 1,
+     "exp_ssim": 0.9689592188037911,
+     "t95_ms": 178.78479490495153,
+     "wire_bpp": 2.830334017290753,
+     "p_ok": 1.0,
+     "file_bpp": 2.7428220122221942
+    },
+    "ssim_gain": -3.3306690738754696e-16,
+    "fastest_at_same_ssim": {
+     "q": 95,
+     "r": 1.0,
+     "receiver": "none",
+     "payload": 1400,
+     "window": 24,
+     "retries": 1,
+     "exp_ssim": 0.9870265610567912,
+     "t95_ms": 72.99031404054872,
+     "wire_bpp": 3.9163471215305314,
+     "p_ok": 1.0,
+     "file_bpp": 3.7969697729591987
+    },
+    "latency_ratio": 23.64979683360532,
+    "fewest_bits_at_same_ssim": {
+     "q": 95,
+     "r": 1.0,
+     "receiver": "none",
+     "payload": 1400,
+     "window": 24,
+     "retries": 1,
+     "exp_ssim": 0.9870265610567912,
+     "t95_ms": 72.99031404054872,
+     "wire_bpp": 3.9163471215305314,
+     "p_ok": 1.0,
+     "file_bpp": 3.7969697729591987
+    },
+    "bits_ratio": 0.7266219477227588
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.6054,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.5388,
+    "one payload size (1,024 B)": 0.9983,
+    "no retransmission (0 retries)": 0.9398,
+    "no receiver repair": 0.9928,
+    "hybrid repair always": 0.3467
+   },
+   "front_use": {
+    "window": {
+     "1": 0,
+     "2": 4,
+     "4": 16,
+     "8": 76,
+     "12": 77,
+     "16": 109,
+     "24": 219,
+     "32": 0,
+     "64": 0
+    },
+    "retries": {
+     "0": 194,
+     "1": 307,
+     "2": 0,
+     "3": 0
+    },
+    "payload": {
+     "512": 0,
+     "1024": 0,
+     "1400": 501
+    },
+    "receiver": {
+     "none": 146,
+     "classical": 178,
+     "hybrid": 177
+    }
+   },
+   "nsga2": {
+    "team default (4 x 1)": {
+     "evaluations": 8,
+     "hv_returned_mean": 0.6692108664379364,
+     "hv_returned_min": 0.2412712448177132,
+     "hv_archive_mean": 0.6852833396875779,
+     "seconds_mean": 0.0006599664688110351
+    },
+    "20 x 10": {
+     "evaluations": 220,
+     "hv_returned_mean": 0.8254509113080107,
+     "hv_returned_min": 0.7024184954002979,
+     "hv_archive_mean": 0.9431511433360493,
+     "seconds_mean": 0.013303923606872558
+    },
+    "40 x 24": {
+     "evaluations": 1000,
+     "hv_returned_mean": 0.9312966259580578,
+     "hv_returned_min": 0.8491340383763746,
+     "hv_archive_mean": 0.9917891030057868,
+     "seconds_mean": 0.06489317417144776
+    },
+    "80 x 60": {
+     "evaluations": 4880,
+     "hv_returned_mean": 0.969787311947376,
+     "hv_returned_min": 0.9601151328400571,
+     "hv_archive_mean": 0.9994248282655469,
+     "seconds_mean": 0.31605517864227295
+    }
+   }
+  },
+  "moderate": {
+   "role": "optimise",
+   "settings": 99144,
+   "front_points": 991,
+   "exact_seconds": 0.52,
+   "s0": {
+    "setting": {
+     "q": 70,
+     "r": 0.75,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.8727041925292046,
+    "t95_ms": 2559.8166359799966,
+    "wire_bpp": 0.8806900244035871,
+    "p_ok": 0.9975,
+    "ssim_if_delivered": 0.8748757246224311
+   },
+   "s0_vs_front": {
+    "dominated": true,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 30,
+     "r": 1.0,
+     "receiver": "hybrid",
+     "payload": 512,
+     "window": 12,
+     "retries": 2,
+     "exp_ssim": 0.8801259279368712,
+     "t95_ms": 568.6856266234201,
+     "wire_bpp": 0.8729348553366709,
+     "p_ok": 1.0,
+     "file_bpp": 0.7859948244241345
+    },
+    "ssim_gain": 0.007421735407666552,
+    "fastest_at_same_ssim": {
+     "q": 95,
+     "r": 0.65,
+     "receiver": "none",
+     "payload": 1024,
+     "window": 16,
+     "retries": 2,
+     "exp_ssim": 0.8913426374484753,
+     "t95_ms": 438.73326532846795,
+     "wire_bpp": 1.772731142435333,
+     "p_ok": 1.0,
+     "file_bpp": 1.6643197223767976
+    },
+    "latency_ratio": 5.834562451204902,
+    "fewest_bits_at_same_ssim": {
+     "q": 45,
+     "r": 0.9,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 24,
+     "retries": 1,
+     "exp_ssim": 0.8731405623418366,
+     "t95_ms": 664.3829300596026,
+     "wire_bpp": 0.8127617952393311,
+     "p_ok": 1.0,
+     "file_bpp": 0.7704269559309301
+    },
+    "bits_ratio": 1.0835770450359978
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.6638,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.5686,
+    "one payload size (1,024 B)": 0.9979,
+    "no retransmission (0 retries)": 0.6543,
+    "no receiver repair": 0.9891,
+    "hybrid repair always": 0.8384
+   },
+   "front_use": {
+    "window": {
+     "1": 0,
+     "2": 4,
+     "4": 397,
+     "8": 59,
+     "12": 263,
+     "16": 151,
+     "24": 100,
+     "32": 17,
+     "64": 0
+    },
+    "retries": {
+     "0": 74,
+     "1": 739,
+     "2": 178,
+     "3": 0
+    },
+    "payload": {
+     "512": 78,
+     "1024": 320,
+     "1400": 593
+    },
+    "receiver": {
+     "none": 263,
+     "classical": 351,
+     "hybrid": 377
+    }
+   },
+   "nsga2": {
+    "team default (4 x 1)": {
+     "evaluations": 8,
+     "hv_returned_mean": 0.5492017046212921,
+     "hv_returned_min": 0.3735988120107729,
+     "hv_archive_mean": 0.5813655450953322,
+     "seconds_mean": 0.0006125926971435547
+    },
+    "20 x 10": {
+     "evaluations": 220,
+     "hv_returned_mean": 0.8249061434332917,
+     "hv_returned_min": 0.7572978484716274,
+     "hv_archive_mean": 0.9193614229588839,
+     "seconds_mean": 0.009508419036865234
+    },
+    "40 x 24": {
+     "evaluations": 1000,
+     "hv_returned_mean": 0.921475915463524,
+     "hv_returned_min": 0.8931677019566089,
+     "hv_archive_mean": 0.9717065318599509,
+     "seconds_mean": 0.04095609188079834
+    },
+    "80 x 60": {
+     "evaluations": 4880,
+     "hv_returned_mean": 0.9621854025392477,
+     "hv_returned_min": 0.9527924802768737,
+     "hv_archive_mean": 0.992070187782373,
+     "seconds_mean": 0.34472873210906985
+    }
+   }
+  },
+  "poor": {
+   "role": "optimise",
+   "settings": 99144,
+   "front_points": 1207,
+   "exact_seconds": 0.68,
+   "s0": {
+    "setting": {
+     "q": 45,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.6693798200960768,
+    "t95_ms": 2149.620128879986,
+    "wire_bpp": 0.32181981791081765,
+    "p_ok": 0.885,
+    "ssim_if_delivered": 0.7559122897609468
+   },
+   "s0_vs_front": {
+    "dominated": true,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 30,
+     "r": 0.55,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 16,
+     "retries": 2,
+     "exp_ssim": 0.7474548688184542,
+     "t95_ms": 749.4223963542353,
+     "wire_bpp": 0.31732709084078076,
+     "p_ok": 1.0,
+     "file_bpp": 0.28716909906021837
+    },
+    "ssim_gain": 0.07807504872237747,
+    "fastest_at_same_ssim": {
+     "q": 20,
+     "r": 0.5,
+     "receiver": "none",
+     "payload": 1400,
+     "window": 12,
+     "retries": 2,
+     "exp_ssim": 0.6702901238925933,
+     "t95_ms": 624.474006117951,
+     "wire_bpp": 0.2210388029201391,
+     "p_ok": 1.0,
+     "file_bpp": 0.19885182155419961
+    },
+    "latency_ratio": 3.442289203105701,
+    "fewest_bits_at_same_ssim": {
+     "q": 30,
+     "r": 0.4,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 4,
+     "retries": 2,
+     "exp_ssim": 0.672770949151186,
+     "t95_ms": 821.1945798747296,
+     "wire_bpp": 0.20008076912674674,
+     "p_ok": 1.0,
+     "file_bpp": 0.17939869576924328
+    },
+    "bits_ratio": 1.6084495242366441
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.5648,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.4842,
+    "one payload size (1,024 B)": 0.9563,
+    "no retransmission (0 retries)": 0.4328,
+    "no receiver repair": 0.9845,
+    "hybrid repair always": 0.9399
+   },
+   "front_use": {
+    "window": {
+     "1": 61,
+     "2": 24,
+     "4": 164,
+     "8": 262,
+     "12": 275,
+     "16": 254,
+     "24": 167,
+     "32": 0,
+     "64": 0
+    },
+    "retries": {
+     "0": 29,
+     "1": 278,
+     "2": 827,
+     "3": 73
+    },
+    "payload": {
+     "512": 0,
+     "1024": 211,
+     "1400": 996
+    },
+    "receiver": {
+     "none": 232,
+     "classical": 449,
+     "hybrid": 526
+    }
+   },
+   "nsga2": {
+    "team default (4 x 1)": {
+     "evaluations": 8,
+     "hv_returned_mean": 0.6443937074919484,
+     "hv_returned_min": 0.5371293647172011,
+     "hv_archive_mean": 0.6662350840531326,
+     "seconds_mean": 0.0005994558334350586
+    },
+    "20 x 10": {
+     "evaluations": 220,
+     "hv_returned_mean": 0.82743646615582,
+     "hv_returned_min": 0.7224087415860988,
+     "hv_archive_mean": 0.937066696252914,
+     "seconds_mean": 0.012614035606384277
+    },
+    "40 x 24": {
+     "evaluations": 1000,
+     "hv_returned_mean": 0.9147571767106124,
+     "hv_returned_min": 0.8606637909672656,
+     "hv_archive_mean": 0.9831270943842826,
+     "seconds_mean": 0.062398004531860354
+    },
+    "80 x 60": {
+     "evaluations": 4880,
+     "hv_returned_mean": 0.9756309722420949,
+     "hv_returned_min": 0.9633911651217024,
+     "hv_archive_mean": 0.9973805099011475,
+     "seconds_mean": 0.3668782949447632
+    }
+   }
+  },
+  "congested": {
+   "role": "optimise",
+   "settings": 99144,
+   "front_points": 1604,
+   "exact_seconds": 0.49,
+   "s0": {
+    "setting": {
+     "q": 45,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.7023449594718886,
+    "t95_ms": 2543.875203879986,
+    "wire_bpp": 0.35228053047784,
+    "p_ok": 0.9283333333333333,
+    "ssim_if_delivered": 0.7559122897609468
+   },
+   "s0_vs_front": {
+    "dominated": true,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 30,
+     "r": 0.6,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 2,
+     "retries": 1,
+     "exp_ssim": 0.7671282743869233,
+     "t95_ms": 1479.8933534212451,
+     "wire_bpp": 0.35169649789848045,
+     "p_ok": 1.0,
+     "file_bpp": 0.3253277138199771
+    },
+    "ssim_gain": 0.06478331491503475,
+    "fastest_at_same_ssim": {
+     "q": 35,
+     "r": 0.55,
+     "receiver": "classical",
+     "payload": 1400,
+     "window": 16,
+     "retries": 0,
+     "exp_ssim": 0.703499242460383,
+     "t95_ms": 486.9779754485234,
+     "wire_bpp": 0.323912253552879,
+     "p_ok": 0.9373306217519971,
+     "file_bpp": 0.31288410353847285
+    },
+    "latency_ratio": 5.2237992930521955,
+    "fewest_bits_at_same_ssim": {
+     "q": 15,
+     "r": 0.6,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 2,
+     "retries": 1,
+     "exp_ssim": 0.7056675551473675,
+     "t95_ms": 1076.5616185217423,
+     "wire_bpp": 0.2410472069607896,
+     "p_ok": 1.0,
+     "file_bpp": 0.2227669750905516
+    },
+    "bits_ratio": 1.4614586699407157
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.799,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.7488,
+    "one payload size (1,024 B)": 0.9923,
+    "no retransmission (0 retries)": 0.6367,
+    "no receiver repair": 0.9886,
+    "hybrid repair always": 0.986
+   },
+   "front_use": {
+    "window": {
+     "1": 0,
+     "2": 163,
+     "4": 187,
+     "8": 300,
+     "12": 261,
+     "16": 254,
+     "24": 164,
+     "32": 140,
+     "64": 135
+    },
+    "retries": {
+     "0": 214,
+     "1": 764,
+     "2": 505,
+     "3": 121
+    },
+    "payload": {
+     "512": 0,
+     "1024": 5,
+     "1400": 1599
+    },
+    "receiver": {
+     "none": 277,
+     "classical": 532,
+     "hybrid": 795
+    }
+   },
+   "nsga2": {
+    "team default (4 x 1)": {
+     "evaluations": 8,
+     "hv_returned_mean": 0.747927976982049,
+     "hv_returned_min": 0.6491045974545004,
+     "hv_archive_mean": 0.7726539114984128,
+     "seconds_mean": 0.0005612373352050781
+    },
+    "20 x 10": {
+     "evaluations": 220,
+     "hv_returned_mean": 0.8995868264888568,
+     "hv_returned_min": 0.8459355140339969,
+     "hv_archive_mean": 0.9540807862448247,
+     "seconds_mean": 0.009680032730102539
+    },
+    "40 x 24": {
+     "evaluations": 1000,
+     "hv_returned_mean": 0.9564009982136197,
+     "hv_returned_min": 0.9360449887062564,
+     "hv_archive_mean": 0.9913416850814183,
+     "seconds_mean": 0.05199589729309082
+    },
+    "80 x 60": {
+     "evaluations": 4880,
+     "hv_returned_mean": 0.984527701893034,
+     "hv_returned_min": 0.979161329472882,
+     "hv_archive_mean": 0.9987810188028572,
+     "seconds_mean": 0.3353449583053589
+    }
+   }
+  },
+  "unstable": {
+   "role": "optimise",
+   "settings": 99144,
+   "front_points": 834,
+   "exact_seconds": 0.48,
+   "s0": {
+    "setting": {
+     "q": 45,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.7238191126155777,
+    "t95_ms": 1133.5934268799863,
+    "wire_bpp": 0.3153054109263427,
+    "p_ok": 0.9575,
+    "ssim_if_delivered": 0.7559122897609468
+   },
+   "s0_vs_front": {
+    "dominated": true,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 25,
+     "r": 0.6,
+     "receiver": "hybrid",
+     "payload": 1024,
+     "window": 4,
+     "retries": 2,
+     "exp_ssim": 0.7523685160948017,
+     "t95_ms": 402.6508370882657,
+     "wire_bpp": 0.3102776339966293,
+     "p_ok": 1.0,
+     "file_bpp": 0.2938750294725412
+    },
+    "ssim_gain": 0.028549403479223967,
+    "fastest_at_same_ssim": {
+     "q": 35,
+     "r": 0.5,
+     "receiver": "classical",
+     "payload": 1400,
+     "window": 8,
+     "retries": 1,
+     "exp_ssim": 0.7282168184398592,
+     "t95_ms": 207.093668613412,
+     "wire_bpp": 0.28205178716343243,
+     "p_ok": 0.9997346234433999,
+     "file_bpp": 0.2689900808251244
+    },
+    "latency_ratio": 5.473819815303477,
+    "fewest_bits_at_same_ssim": {
+     "q": 30,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 8,
+     "retries": 1,
+     "exp_ssim": 0.7260256112064305,
+     "t95_ms": 307.49993120616165,
+     "wire_bpp": 0.25988694001493734,
+     "p_ok": 0.9998928984899558,
+     "file_bpp": 0.24706291328828595
+    },
+    "bits_ratio": 1.2132406919263434
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.7066,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.6498,
+    "one payload size (1,024 B)": 0.9777,
+    "no retransmission (0 retries)": 0.6931,
+    "no receiver repair": 0.9873,
+    "hybrid repair always": 0.9319
+   },
+   "front_use": {
+    "window": {
+     "1": 9,
+     "2": 4,
+     "4": 172,
+     "8": 490,
+     "12": 34,
+     "16": 108,
+     "24": 14,
+     "32": 3,
+     "64": 0
+    },
+    "retries": {
+     "0": 90,
+     "1": 315,
+     "2": 251,
+     "3": 178
+    },
+    "payload": {
+     "512": 7,
+     "1024": 338,
+     "1400": 489
+    },
+    "receiver": {
+     "none": 141,
+     "classical": 277,
+     "hybrid": 416
+    }
+   },
+   "nsga2": {
+    "team default (4 x 1)": {
+     "evaluations": 8,
+     "hv_returned_mean": 0.6933973789478798,
+     "hv_returned_min": 0.5735587455296169,
+     "hv_archive_mean": 0.7067836794919325,
+     "seconds_mean": 0.00043785572052001953
+    },
+    "20 x 10": {
+     "evaluations": 220,
+     "hv_returned_mean": 0.8990719985199034,
+     "hv_returned_min": 0.8452648933924946,
+     "hv_archive_mean": 0.9514525431368721,
+     "seconds_mean": 0.010225820541381835
+    },
+    "40 x 24": {
+     "evaluations": 1000,
+     "hv_returned_mean": 0.9503865520427223,
+     "hv_returned_min": 0.9411098862929606,
+     "hv_archive_mean": 0.9851059662071557,
+     "seconds_mean": 0.048758840560913085
+    },
+    "80 x 60": {
+     "evaluations": 4880,
+     "hv_returned_mean": 0.9770606627359608,
+     "hv_returned_min": 0.9670152001109512,
+     "hv_archive_mean": 0.9981212095024985,
+     "seconds_mean": 0.33801510334014895
+    }
+   }
+  },
+  "unseen_a": {
+   "role": "unseen",
+   "settings": 99144,
+   "front_points": 787,
+   "exact_seconds": 0.59,
+   "s0": {
+    "setting": {
+     "q": 45,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.7238191126155777,
+    "t95_ms": 1265.9832648799863,
+    "wire_bpp": 0.3153054109263427,
+    "p_ok": 0.9575,
+    "ssim_if_delivered": 0.7559122897609468
+   },
+   "s0_vs_front": {
+    "dominated": true,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 25,
+     "r": 0.6,
+     "receiver": "hybrid",
+     "payload": 1024,
+     "window": 8,
+     "retries": 2,
+     "exp_ssim": 0.7523685160948017,
+     "t95_ms": 429.4035250414013,
+     "wire_bpp": 0.3102776339966293,
+     "p_ok": 1.0,
+     "file_bpp": 0.2938750294725412
+    },
+    "ssim_gain": 0.028549403479223967,
+    "fastest_at_same_ssim": {
+     "q": 35,
+     "r": 0.5,
+     "receiver": "classical",
+     "payload": 1400,
+     "window": 12,
+     "retries": 1,
+     "exp_ssim": 0.7282168184398592,
+     "t95_ms": 214.70114782515913,
+     "wire_bpp": 0.28205178716343243,
+     "p_ok": 0.9997346234433999,
+     "file_bpp": 0.2689900808251244
+    },
+    "latency_ratio": 5.896490436608816,
+    "fewest_bits_at_same_ssim": {
+     "q": 30,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 12,
+     "retries": 1,
+     "exp_ssim": 0.7260256112064305,
+     "t95_ms": 316.5909767863006,
+     "wire_bpp": 0.25988694001493734,
+     "p_ok": 0.9998928984899558,
+     "file_bpp": 0.24706291328828595
+    },
+    "bits_ratio": 1.2132406919263434
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.6152,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.5481,
+    "one payload size (1,024 B)": 0.9584,
+    "no retransmission (0 retries)": 0.7045,
+    "no receiver repair": 0.9895,
+    "hybrid repair always": 0.8988
+   },
+   "front_use": {
+    "window": {
+     "1": 8,
+     "2": 4,
+     "4": 37,
+     "8": 295,
+     "12": 217,
+     "16": 6,
+     "24": 129,
+     "32": 10,
+     "64": 81
+    },
+    "retries": {
+     "0": 99,
+     "1": 313,
+     "2": 259,
+     "3": 116
+    },
+    "payload": {
+     "512": 11,
+     "1024": 245,
+     "1400": 531
+    },
+    "receiver": {
+     "none": 149,
+     "classical": 259,
+     "hybrid": 379
+    }
+   }
+  },
+  "unseen_b": {
+   "role": "unseen",
+   "settings": 99144,
+   "front_points": 1615,
+   "exact_seconds": 0.53,
+   "s0": {
+    "setting": {
+     "q": 70,
+     "r": 0.75,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.8748757246224311,
+    "t95_ms": 1472.1599169799968,
+    "wire_bpp": 0.8517931875548774,
+    "p_ok": 1.0,
+    "ssim_if_delivered": 0.8748757246224311
+   },
+   "s0_vs_front": {
+    "dominated": true,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 30,
+     "r": 1.0,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 12,
+     "retries": 1,
+     "exp_ssim": 0.8801259279368712,
+     "t95_ms": 379.16454487544104,
+     "wire_bpp": 0.821268122165923,
+     "p_ok": 1.0,
+     "file_bpp": 0.7859948244241345
+    },
+    "ssim_gain": 0.005250203314440038,
+    "fastest_at_same_ssim": {
+     "q": 35,
+     "r": 1.0,
+     "receiver": "none",
+     "payload": 512,
+     "window": 32,
+     "retries": 2,
+     "exp_ssim": 0.8752737256824425,
+     "t95_ms": 152.7532235094428,
+     "wire_bpp": 0.9593885695086908,
+     "p_ok": 1.0,
+     "file_bpp": 0.8668856351260312
+    },
+    "latency_ratio": 9.637504748886636,
+    "fewest_bits_at_same_ssim": {
+     "q": 30,
+     "r": 1.0,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 1,
+     "retries": 1,
+     "exp_ssim": 0.8801259279368712,
+     "t95_ms": 1071.9431169674506,
+     "wire_bpp": 0.8119928558787602,
+     "p_ok": 1.0,
+     "file_bpp": 0.7859948244241345
+    },
+    "bits_ratio": 1.0490156180414225
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.9064,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.8733,
+    "one payload size (1,024 B)": 0.9818,
+    "no retransmission (0 retries)": 0.8626,
+    "no receiver repair": 0.9894,
+    "hybrid repair always": 0.9713
+   },
+   "front_use": {
+    "window": {
+     "1": 165,
+     "2": 4,
+     "4": 170,
+     "8": 283,
+     "12": 302,
+     "16": 52,
+     "24": 155,
+     "32": 402,
+     "64": 82
+    },
+    "retries": {
+     "0": 225,
+     "1": 1151,
+     "2": 235,
+     "3": 4
+    },
+    "payload": {
+     "512": 798,
+     "1024": 10,
+     "1400": 807
+    },
+    "receiver": {
+     "none": 374,
+     "classical": 535,
+     "hybrid": 706
+    }
+   }
+  },
+  "unseen_c": {
+   "role": "unseen",
+   "settings": 99144,
+   "front_points": 1172,
+   "exact_seconds": 0.55,
+   "s0": {
+    "setting": {
+     "q": 45,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.6804357906613818,
+    "t95_ms": 2709.649900879986,
+    "wire_bpp": 0.32994427109677565,
+    "p_ok": 0.9,
+    "ssim_if_delivered": 0.7559122897609468
+   },
+   "s0_vs_front": {
+    "dominated": true,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 30,
+     "r": 0.55,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 4,
+     "retries": 3,
+     "exp_ssim": 0.7474548688184542,
+     "t95_ms": 1484.1600330550468,
+     "wire_bpp": 0.3293823766102434,
+     "p_ok": 1.0,
+     "file_bpp": 0.28716909906021837
+    },
+    "ssim_gain": 0.06701907815707242,
+    "fastest_at_same_ssim": {
+     "q": 45,
+     "r": 0.4,
+     "receiver": "none",
+     "payload": 512,
+     "window": 32,
+     "retries": 2,
+     "exp_ssim": 0.6813412674934463,
+     "t95_ms": 682.3395350290366,
+     "wire_bpp": 0.26293166565881415,
+     "p_ok": 1.0,
+     "file_bpp": 0.21966514157053701
+    },
+    "latency_ratio": 3.9711166681330847,
+    "fewest_bits_at_same_ssim": {
+     "q": 25,
+     "r": 0.45,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 4,
+     "retries": 2,
+     "exp_ssim": 0.6856221804014045,
+     "t95_ms": 1079.2372307355206,
+     "wire_bpp": 0.22045592728703822,
+     "p_ok": 0.9996781089475445,
+     "file_bpp": 0.19185446223185024
+    },
+    "bits_ratio": 1.49664504446361
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.6888,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.5274,
+    "one payload size (1,024 B)": 0.9166,
+    "no retransmission (0 retries)": 0.2827,
+    "no receiver repair": 0.9876,
+    "hybrid repair always": 0.9835
+   },
+   "front_use": {
+    "window": {
+     "1": 16,
+     "2": 22,
+     "4": 105,
+     "8": 202,
+     "12": 235,
+     "16": 260,
+     "24": 163,
+     "32": 105,
+     "64": 64
+    },
+    "retries": {
+     "0": 45,
+     "1": 130,
+     "2": 882,
+     "3": 115
+    },
+    "payload": {
+     "512": 915,
+     "1024": 0,
+     "1400": 257
+    },
+    "receiver": {
+     "none": 215,
+     "classical": 400,
+     "hybrid": 557
+    }
+   }
+  },
+  "unseen_d": {
+   "role": "unseen",
+   "settings": 99144,
+   "front_points": 698,
+   "exact_seconds": 0.51,
+   "s0": {
+    "setting": {
+     "q": 45,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.7559122897609468,
+    "t95_ms": 1967.2043448799861,
+    "wire_bpp": 0.327502599748308,
+    "p_ok": 1.0,
+    "ssim_if_delivered": 0.7559122897609468
+   },
+   "s0_vs_front": {
+    "dominated": true,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 35,
+     "r": 0.55,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 16,
+     "retries": 1,
+     "exp_ssim": 0.7587110787399499,
+     "t95_ms": 517.1053936691178,
+     "wire_bpp": 0.32682251339557156,
+     "p_ok": 1.0,
+     "file_bpp": 0.31288410353847285
+    },
+    "ssim_gain": 0.0027987889790030973,
+    "fastest_at_same_ssim": {
+     "q": 40,
+     "r": 0.55,
+     "receiver": "classical",
+     "payload": 1400,
+     "window": 16,
+     "retries": 1,
+     "exp_ssim": 0.7585808394563358,
+     "t95_ms": 431.51539305530747,
+     "wire_bpp": 0.3497239717810854,
+     "p_ok": 1.0,
+     "file_bpp": 0.33453432828514756
+    },
+    "latency_ratio": 4.558827741813254,
+    "fewest_bits_at_same_ssim": {
+     "q": 45,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 16,
+     "retries": 1,
+     "exp_ssim": 0.7559122897609468,
+     "t95_ms": 514.2194123597039,
+     "wire_bpp": 0.32134571743291673,
+     "p_ok": 1.0,
+     "file_bpp": 0.3077692839274832
+    },
+    "bits_ratio": 1.019159683734315
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.5469,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.4567,
+    "one payload size (1,024 B)": 0.9981,
+    "no retransmission (0 retries)": 0.643,
+    "no receiver repair": 0.988,
+    "hybrid repair always": 0.9045
+   },
+   "front_use": {
+    "window": {
+     "1": 0,
+     "2": 4,
+     "4": 16,
+     "8": 99,
+     "12": 46,
+     "16": 235,
+     "24": 201,
+     "32": 97,
+     "64": 0
+    },
+    "retries": {
+     "0": 83,
+     "1": 456,
+     "2": 159,
+     "3": 0
+    },
+    "payload": {
+     "512": 0,
+     "1024": 172,
+     "1400": 526
+    },
+    "receiver": {
+     "none": 171,
+     "classical": 247,
+     "hybrid": 280
+    }
+   }
+  },
+  "unseen_e": {
+   "role": "unseen",
+   "settings": 99144,
+   "front_points": 1492,
+   "exact_seconds": 0.57,
+   "s0": {
+    "setting": {
+     "q": 45,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1033,
+     "window": 1,
+     "retries": 1,
+     "timeout_ms": 500.0
+    },
+    "exp_ssim": 0.6874993858140498,
+    "t95_ms": 3195.954744879985,
+    "wire_bpp": 0.3207401061981461,
+    "p_ok": 0.9091666666666667,
+    "ssim_if_delivered": 0.7559122897609468
+   },
+   "s0_vs_front": {
+    "dominated": true,
+    "best_ssim_no_slower_no_more_bits": {
+     "q": 25,
+     "r": 0.6,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 1,
+     "retries": 3,
+     "exp_ssim": 0.7517566314040262,
+     "t95_ms": 2855.1668112898533,
+     "wire_bpp": 0.32057695358719274,
+     "p_ok": 0.9991461731766691,
+     "file_bpp": 0.2938750294725412
+    },
+    "ssim_gain": 0.06425724558997636,
+    "fastest_at_same_ssim": {
+     "q": 25,
+     "r": 0.5,
+     "receiver": "none",
+     "payload": 1400,
+     "window": 12,
+     "retries": 1,
+     "exp_ssim": 0.6897238127219621,
+     "t95_ms": 504.8942758299306,
+     "wire_bpp": 0.3363398588605586,
+     "p_ok": 0.9989600110984854,
+     "file_bpp": 0.22409175369796222
+    },
+    "latency_ratio": 6.3299484622331414,
+    "fewest_bits_at_same_ssim": {
+     "q": 20,
+     "r": 0.5,
+     "receiver": "hybrid",
+     "payload": 1400,
+     "window": 1,
+     "retries": 2,
+     "exp_ssim": 0.6924856962890168,
+     "t95_ms": 1723.1336521663954,
+     "wire_bpp": 0.21702418316229768,
+     "p_ok": 1.0,
+     "file_bpp": 0.19885182155419961
+    },
+    "bits_ratio": 1.4779003036647131
+   },
+   "frozen": {
+    "stop-and-wait only (window 1)": 0.7904,
+    "fixed transport (1,024 B, window 1, 1 retry)": 0.6123,
+    "one payload size (1,024 B)": 0.9813,
+    "no retransmission (0 retries)": 0.5547,
+    "no receiver repair": 0.9875,
+    "hybrid repair always": 0.9942
+   },
+   "front_use": {
+    "window": {
+     "1": 117,
+     "2": 231,
+     "4": 196,
+     "8": 186,
+     "12": 452,
+     "16": 204,
+     "24": 72,
+     "32": 19,
+     "64": 15
+    },
+    "retries": {
+     "0": 99,
+     "1": 240,
+     "2": 474,
+     "3": 679
+    },
+    "payload": {
+     "512": 276,
+     "1024": 348,
+     "1400": 868
+    },
+    "receiver": {
+     "none": 96,
+     "classical": 375,
+     "hybrid": 1021
+    }
+   }
+  }
+ }
+}

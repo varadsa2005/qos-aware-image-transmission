@@ -1,0 +1,24 @@
+{
+ "kodak_768x512": {
+  "pixels": 393216,
+  "jpeg_bytes": 12232,
+  "transmit_ms": 1.2,
+  "none_ms": 0.5,
+  "classical_ms": 23.4,
+  "hybrid_ms": 148.9,
+  "ssim_ms": 23.8,
+  "psnr_ms": 2.4
+ },
+ "div2k_like_2040x1356": {
+  "pixels": 2766240,
+  "jpeg_bytes": 70066,
+  "transmit_ms": 6.6,
+  "none_ms": 3.6,
+  "classical_ms": 234.2,
+  "hybrid_ms": 1059.7,
+  "ssim_ms": 264.2,
+  "psnr_ms": 24.8
+ },
+ "threads": 1,
+ "peak_rss_mb": 1040.0
+}

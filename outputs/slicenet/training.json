@@ -1,0 +1,26 @@
+{
+ "train_images": 105,
+ "val_images": 14,
+ "patches": 12600,
+ "val_cases": 84,
+ "steps": 4000,
+ "batch": 16,
+ "slicenet": {
+  "parameters": 110800,
+  "val_ssim_linear": 0.7419975397605745,
+  "val_ssim": 0.7460639876505686,
+  "val_gain": 0.004066447889994107,
+  "train_sec": 1185.6
+ },
+ "cost_ms_per_mp": {
+  "conceal_per_mp": 82.62097930903748,
+  "slicenet_per_mp": 253.58015747073415
+ },
+ "slicenet_nomask": {
+  "parameters": 69328,
+  "val_ssim_linear": 0.7419975397605745,
+  "val_ssim": 0.7450580476295381,
+  "val_gain": 0.0030605078689636134,
+  "train_sec": 1246.6
+ }
+}

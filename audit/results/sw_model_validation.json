@@ -1,0 +1,159 @@
+{
+ "configs": [
+  {
+   "scenario": "good",
+   "kb": 6,
+   "payload": 1024,
+   "retries": 1,
+   "runs": 200,
+   "p_ns3": 1.0,
+   "p_model": 0.9999760242335192,
+   "p_se": 0.0,
+   "dur_ns3": 132.636,
+   "dur_model": 131.12103591320943
+  },
+  {
+   "scenario": "good",
+   "kb": 40,
+   "payload": 1024,
+   "retries": 1,
+   "runs": 200,
+   "p_ns3": 1.0,
+   "p_model": 0.9998401724144289,
+   "p_se": 0.0,
+   "dur_ns3": 884.24,
+   "dur_model": 874.1402394213961
+  },
+  {
+   "scenario": "good",
+   "kb": 40,
+   "payload": 512,
+   "retries": 3,
+   "runs": 200,
+   "p_ns3": 1.0,
+   "p_model": 0.9999999987385276,
+   "p_se": 0.0,
+   "dur_ns3": 1701.4239999999998,
+   "dur_model": 1695.5426556747882
+  },
+  {
+   "scenario": "good",
+   "kb": 120,
+   "payload": 1200,
+   "retries": 0,
+   "runs": 200,
+   "p_ns3": 0.79,
+   "p_model": 0.8186488294786379,
+   "p_se": 0.028801041647829335,
+   "dur_ns3": 2101.6,
+   "dur_model": 2101.6
+  },
+  {
+   "scenario": "moderate",
+   "kb": 6,
+   "payload": 1024,
+   "retries": 1,
+   "runs": 200,
+   "p_ns3": 0.995,
+   "p_model": 0.9906278498513825,
+   "p_se": 0.004987484335815003,
+   "dur_ns3": 733.7202010050248,
+   "dur_model": 739.9547210465565
+  },
+  {
+   "scenario": "moderate",
+   "kb": 40,
+   "payload": 1024,
+   "retries": 1,
+   "runs": 200,
+   "p_ns3": 0.94,
+   "p_model": 0.9391541643215544,
+   "p_se": 0.016792855623746668,
+   "dur_ns3": 4929.178723404255,
+   "dur_model": 4933.03147364371
+  },
+  {
+   "scenario": "moderate",
+   "kb": 40,
+   "payload": 512,
+   "retries": 3,
+   "runs": 200,
+   "p_ns3": 1.0,
+   "p_model": 0.9998057476934863,
+   "p_se": 0.0,
+   "dur_ns3": 9732.119999999999,
+   "dur_model": 9710.42783368019
+  },
+  {
+   "scenario": "moderate",
+   "kb": 120,
+   "payload": 1200,
+   "retries": 0,
+   "runs": 200,
+   "p_ns3": 0.015,
+   "p_model": 0.017587946605721418,
+   "p_se": 0.008595056718835543,
+   "dur_ns3": 10508.0,
+   "dur_model": 10508.0
+  },
+  {
+   "scenario": "poor",
+   "kb": 6,
+   "payload": 1024,
+   "retries": 1,
+   "runs": 200,
+   "p_ns3": 0.945,
+   "p_model": 0.9443009725026275,
+   "p_se": 0.01612063894515351,
+   "dur_ns3": 1551.3972486772484,
+   "dur_model": 1569.2348063781321
+  },
+  {
+   "scenario": "poor",
+   "kb": 40,
+   "payload": 1024,
+   "retries": 1,
+   "runs": 200,
+   "p_ns3": 0.68,
+   "p_model": 0.6824480225108099,
+   "p_se": 0.03298484500494128,
+   "dur_ns3": 10420.09411764706,
+   "dur_model": 10461.565375854214
+  },
+  {
+   "scenario": "poor",
+   "kb": 40,
+   "payload": 512,
+   "retries": 3,
+   "runs": 200,
+   "p_ns3": 0.985,
+   "p_model": 0.9928859684460277,
+   "p_se": 0.008595056718835543,
+   "dur_ns3": 20797.515532994927,
+   "dur_model": 20781.513460292244
+  },
+  {
+   "scenario": "poor",
+   "kb": 120,
+   "payload": 1200,
+   "retries": 0,
+   "runs": 200,
+   "p_ns3": 0.0,
+   "p_model": 3.50526662488289e-05,
+   "p_se": 0.0,
+   "dur_ns3": null,
+   "dur_model": 22032.0
+  }
+ ],
+ "worst_case_pooled": {
+  "scenario": "poor",
+  "kb": 40,
+  "payload": 1024,
+  "retries": 1,
+  "runs": 1600,
+  "p_ns3": 0.67375,
+  "p_model": 0.6824480225108099,
+  "p_se": 0.011720999784041463
+ },
+ "max_abs_duration_error_pct": 1.149773709866534
+}

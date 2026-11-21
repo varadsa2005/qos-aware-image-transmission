@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Temporary NS-3 and simulation outputs
+outputs/ns3_bridge/
+outputs/ns3_optimizer/
+outputs/logs/
+
+outputs/roadmap/
+outputs/results/
+
+# Keep the research artifacts in outputs/: tables, cache, policy, level1, level2, e2e, repair, transport,
+# slicenet, checkpoints, tuning, figures and end_to_end are tracked (`make report` and the demo need them)
+
+# Local datasets: download separately
+data/*
+!data/README.md
+
+# Local environment files
+.env
+.env.*
+
+# Downloaded weights (scripts/get_data.py)
+pretrained/*.pth

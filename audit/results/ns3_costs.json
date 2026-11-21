@@ -1,0 +1,12 @@
+{
+ "binary": "ns3.49-qos-image-transfer-real-optimized",
+ "per_size_ms": {
+  "10000": 18.2,
+  "50000": 17.9,
+  "200000": 21.9,
+  "800000": 33.3
+ },
+ "mean_binary_ms": 22.8,
+ "ns3_run_ms_50kB": 127.6,
+ "ratio": 7.1
+}

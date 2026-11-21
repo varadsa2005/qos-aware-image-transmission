@@ -1,0 +1,211 @@
+{
+ "reference": {
+  "settings": 23478,
+  "front_points": 5868,
+  "normalised_hv": 1.2006011965587107,
+  "normalisation": {
+   "ideal": [
+    0.021847395102183143,
+    0.017830403645833333,
+    0.10461479999861467
+   ],
+   "nadir": [
+    0.5312135711312294,
+    3.342592366536458,
+    330.91104990000133
+   ]
+  }
+ },
+ "grids": {
+  "coarse grid (36)": {
+   "evaluations": 36,
+   "hv_share": 0.9533757947354735,
+   "igd_plus": 0.01973686423832007
+  },
+  "dense grid (540)": {
+   "evaluations": 540,
+   "hv_share": 0.9923845528207782,
+   "igd_plus": 0.0022412210062243408
+  }
+ },
+ "methods": {
+  "MOPSO, external archive | default": {
+   "evaluations": 4880,
+   "distinct_settings_mean": 3784.0,
+   "returned_points_mean": 100.0,
+   "hv_returned_mean": 0.9836614728316591,
+   "hv_returned_sd": 0.0026891493321445975,
+   "hv_archive_mean": 0.9989378373048039,
+   "hv_archive_sd": 0.0002698177954533474,
+   "igd_plus_archive_mean": 0.0007906621773360962
+  },
+  "MOPSO, external archive | small": {
+   "evaluations": 220,
+   "distinct_settings_mean": 216.5,
+   "returned_points_mean": 100.0,
+   "hv_returned_mean": 0.950704448276308,
+   "hv_returned_sd": 0.013901813534865887,
+   "hv_archive_mean": 0.9521278589035674,
+   "hv_archive_sd": 0.01402647391812747,
+   "igd_plus_archive_mean": 0.00724074971110242
+  },
+  "NSGA-II, mixed variables | default": {
+   "evaluations": 4880,
+   "distinct_settings_mean": 4869.0,
+   "returned_points_mean": 80.0,
+   "hv_returned_mean": 0.9775055635060845,
+   "hv_returned_sd": 0.00297015214465454,
+   "hv_archive_mean": 0.9995230310801769,
+   "hv_archive_sd": 4.696883832941145e-05,
+   "igd_plus_archive_mean": 0.0006586075346081798
+  },
+  "NSGA-II, mixed variables | small": {
+   "evaluations": 220,
+   "distinct_settings_mean": 220.0,
+   "returned_points_mean": 20.0,
+   "hv_returned_mean": 0.9313801257600028,
+   "hv_returned_sd": 0.020250061725838223,
+   "hv_archive_mean": 0.9811859849449404,
+   "hv_archive_sd": 0.00846844464581309,
+   "igd_plus_archive_mean": 0.006440887922802943
+  },
+  "NSGA-II, original operators | default": {
+   "evaluations": 4880,
+   "distinct_settings_mean": 2533.0,
+   "returned_points_mean": 80.0,
+   "hv_returned_mean": 0.9734842556363589,
+   "hv_returned_sd": 0.005633340418943328,
+   "hv_archive_mean": 0.9987098469361179,
+   "hv_archive_sd": 0.00030971832254256075,
+   "igd_plus_archive_mean": 0.0012700642354496546
+  },
+  "NSGA-II, original operators | small": {
+   "evaluations": 220,
+   "distinct_settings_mean": 156.9,
+   "returned_points_mean": 20.0,
+   "hv_returned_mean": 0.9241106940977565,
+   "hv_returned_sd": 0.02406048132933075,
+   "hv_archive_mean": 0.9656893154237748,
+   "hv_archive_sd": 0.013022004989577092,
+   "igd_plus_archive_mean": 0.008767376764374071
+  },
+  "PSO, weighted sum (previous) | default": {
+   "evaluations": 4800,
+   "distinct_settings_mean": 648.2,
+   "returned_points_mean": 5.0,
+   "hv_returned_mean": 0.9036728487905836,
+   "hv_returned_sd": 1.1702778228589004e-16,
+   "hv_archive_mean": 0.9943902648608244,
+   "hv_archive_sd": 0.000439853063750046,
+   "igd_plus_archive_mean": 0.0030778054517790433
+  },
+  "PSO, weighted sum (previous) | small": {
+   "evaluations": 220,
+   "distinct_settings_mean": 154.6,
+   "returned_points_mean": 4.8,
+   "hv_returned_mean": 0.8941829880500946,
+   "hv_returned_sd": 0.01141989625162948,
+   "hv_archive_mean": 0.9839862924742164,
+   "hv_archive_sd": 0.006599098422360455,
+   "igd_plus_archive_mean": 0.008397388499317903
+  },
+  "Sobol sampling | default": {
+   "evaluations": 4880,
+   "distinct_settings_mean": 4720.6,
+   "returned_points_mean": 1751.9,
+   "hv_returned_mean": 0.9951993483347221,
+   "hv_returned_sd": 0.00032264614581537085,
+   "hv_archive_mean": 0.9951993483347221,
+   "hv_archive_sd": 0.00032264614581537085,
+   "igd_plus_archive_mean": 0.0008082797810876086
+  },
+  "Sobol sampling | small": {
+   "evaluations": 220,
+   "distinct_settings_mean": 220.0,
+   "returned_points_mean": 159.0,
+   "hv_returned_mean": 0.9726273583352667,
+   "hv_returned_sd": 0.0028496852049813576,
+   "hv_archive_mean": 0.9726273583352667,
+   "hv_archive_sd": 0.0028496852049813576,
+   "igd_plus_archive_mean": 0.005029540800380184
+  }
+ },
+ "tests": {
+  "small": [
+   {
+    "a": "NSGA-II, mixed variables",
+    "b": "MOPSO, external archive",
+    "median_a": 0.9837281043666946,
+    "median_b": 0.9540651521593919,
+    "mann_whitney_p": 0.00043963875262656454,
+    "a12": 0.97,
+    "holm_p": 0.0013189162578796936
+   },
+   {
+    "a": "NSGA-II, mixed variables",
+    "b": "NSGA-II, original operators",
+    "median_a": 0.9837281043666946,
+    "median_b": 0.9722665680550293,
+    "mann_whitney_p": 0.009108496398030965,
+    "a12": 0.85,
+    "holm_p": 0.01821699279606193
+   },
+   {
+    "a": "MOPSO, external archive",
+    "b": "PSO, weighted sum (previous)",
+    "median_a": 0.9540651521593919,
+    "median_b": 0.9865361718182973,
+    "mann_whitney_p": 0.00024612812790522973,
+    "a12": 0.01,
+    "holm_p": 0.000984512511620919
+   },
+   {
+    "a": "NSGA-II, mixed variables",
+    "b": "Sobol sampling",
+    "median_a": 0.9837281043666946,
+    "median_b": 0.9732521819730919,
+    "mann_whitney_p": 0.025748080821108063,
+    "a12": 0.8,
+    "holm_p": 0.025748080821108063
+   }
+  ],
+  "default": [
+   {
+    "a": "NSGA-II, mixed variables",
+    "b": "MOPSO, external archive",
+    "median_a": 0.9995293094499759,
+    "median_b": 0.9990824825914902,
+    "mann_whitney_p": 0.00018267179110955002,
+    "a12": 1.0,
+    "holm_p": 0.0007306871644382001
+   },
+   {
+    "a": "NSGA-II, mixed variables",
+    "b": "NSGA-II, original operators",
+    "median_a": 0.9995293094499759,
+    "median_b": 0.9987189274527029,
+    "mann_whitney_p": 0.00018267179110955002,
+    "a12": 1.0,
+    "holm_p": 0.0007306871644382001
+   },
+   {
+    "a": "MOPSO, external archive",
+    "b": "PSO, weighted sum (previous)",
+    "median_a": 0.9990824825914902,
+    "median_b": 0.9944430962245517,
+    "mann_whitney_p": 0.00018267179110955002,
+    "a12": 1.0,
+    "holm_p": 0.0007306871644382001
+   },
+   {
+    "a": "NSGA-II, mixed variables",
+    "b": "Sobol sampling",
+    "median_a": 0.9995293094499759,
+    "median_b": 0.9951980961998534,
+    "mann_whitney_p": 0.00018267179110955002,
+    "a12": 1.0,
+    "holm_p": 0.0007306871644382001
+   }
+  ]
+ }
+}

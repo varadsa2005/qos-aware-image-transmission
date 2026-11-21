@@ -1,0 +1,110 @@
+{
+ "0_0": {
+  "deblock": "bilateral",
+  "strength": 20.0,
+  "interp": "lanczos",
+  "usm_sigma": 2.0,
+  "usm_amount": 0.3,
+  "chroma_radius": 4,
+  "chroma_eps": 400.0
+ },
+ "0_1": {
+  "deblock": "bilateral",
+  "strength": 10.0,
+  "interp": "lanczos",
+  "usm_sigma": 1.0,
+  "usm_amount": 0.0,
+  "chroma_radius": 4,
+  "chroma_eps": 400.0
+ },
+ "0_2": {
+  "deblock": "nlm",
+  "strength": 4.0,
+  "interp": "lanczos",
+  "usm_sigma": 1.0,
+  "usm_amount": 0.0,
+  "chroma_radius": 4,
+  "chroma_eps": 400.0
+ },
+ "0_3": {
+  "deblock": "bilateral",
+  "strength": 10.0,
+  "interp": "lanczos",
+  "usm_sigma": 1.0,
+  "usm_amount": 0.0,
+  "chroma_radius": 4,
+  "chroma_eps": 400.0
+ },
+ "1_0": {
+  "deblock": "bilateral",
+  "strength": 10.0,
+  "interp": "lanczos",
+  "usm_sigma": 2.0,
+  "usm_amount": 0.3,
+  "chroma_radius": 4,
+  "chroma_eps": 400.0
+ },
+ "1_1": {
+  "deblock": "bilateral",
+  "strength": 10.0,
+  "interp": "lanczos",
+  "usm_sigma": 2.0,
+  "usm_amount": 0.3,
+  "chroma_radius": 4,
+  "chroma_eps": 400.0
+ },
+ "1_2": {
+  "deblock": "none",
+  "strength": 0.0,
+  "interp": "lanczos",
+  "usm_sigma": 1.0,
+  "usm_amount": 0.0,
+  "chroma_radius": 3,
+  "chroma_eps": 100.0
+ },
+ "1_3": {
+  "deblock": "bilateral",
+  "strength": 10.0,
+  "interp": "lanczos",
+  "usm_sigma": 1.0,
+  "usm_amount": 0.0,
+  "chroma_radius": 3,
+  "chroma_eps": 100.0
+ },
+ "2_0": {
+  "deblock": "none",
+  "strength": 0.0,
+  "interp": "lanczos",
+  "usm_sigma": 0.8,
+  "usm_amount": 0.6,
+  "chroma_radius": 3,
+  "chroma_eps": 100.0
+ },
+ "2_1": {
+  "deblock": "none",
+  "strength": 0.0,
+  "interp": "lanczos",
+  "usm_sigma": 0.8,
+  "usm_amount": 0.3,
+  "chroma_radius": 3,
+  "chroma_eps": 100.0
+ },
+ "2_2": {
+  "deblock": "none",
+  "strength": 0.0,
+  "interp": "lanczos",
+  "usm_sigma": 1.2,
+  "usm_amount": 0.3,
+  "chroma_radius": 2,
+  "chroma_eps": 25.0
+ },
+ "2_3": {
+  "deblock": "none",
+  "strength": 0.0,
+  "interp": "lanczos",
+  "usm_sigma": 1.0,
+  "usm_amount": 0.0,
+  "chroma_radius": 2,
+  "chroma_eps": 25.0
+ }
+}

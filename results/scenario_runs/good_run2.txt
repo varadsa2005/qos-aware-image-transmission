@@ -1,0 +1,22 @@
+[0/2] Re-checking globbed directories...
+ninja: no work to do.
+
+====================================
+       QOS NETWORK SCENARIO
+====================================
+Scenario: good
+Bandwidth: 10.0000 Mbps
+Added link delay: 10.0000 ms
+Configured packet error probability: 0.1000 %
+
+===== APPLICATION RESULTS =====
+Flow ID: 1
+Packets transmitted: 1000
+Packets received: 998
+Packets lost: 2
+Packet Delivery Ratio: 99.8000 %
+Packet Loss Ratio: 0.2000 %
+Average Delay: 10.8432 ms
+Average Jitter: 0.0000 ms
+Throughput: 8.3173 Mbps
+====================================

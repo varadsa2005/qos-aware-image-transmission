@@ -1,0 +1,56 @@
+{
+ "good/none": {
+  "pdr": 99.88,
+  "delay_ms": 10.84,
+  "jitter_ms": 0.0,
+  "queue_drops": 0.0
+ },
+ "good/fifo1000": {
+  "pdr": 99.88,
+  "delay_ms": 10.84,
+  "jitter_ms": 0.0,
+  "queue_drops": 0.0
+ },
+ "good/codel": {
+  "pdr": 99.88,
+  "delay_ms": 10.84,
+  "jitter_ms": 0.0,
+  "queue_drops": 0.0
+ },
+ "moderate/none": {
+  "pdr": 32.92,
+  "delay_ms": 392.57,
+  "jitter_ms": 1.49,
+  "queue_drops": 663.0
+ },
+ "moderate/fifo1000": {
+  "pdr": 98.08,
+  "delay_ms": 1661.62,
+  "jitter_ms": 3.28,
+  "queue_drops": 0.0
+ },
+ "moderate/codel": {
+  "pdr": 78.3,
+  "delay_ms": 1280.4,
+  "jitter_ms": 3.02,
+  "queue_drops": 202.0
+ },
+ "poor/none": {
+  "pdr": 14.86,
+  "delay_ms": 1235.15,
+  "jitter_ms": 11.51,
+  "queue_drops": 840.0
+ },
+ "poor/fifo1000": {
+  "pdr": 94.8,
+  "delay_ms": 8073.84,
+  "jitter_ms": 16.74,
+  "queue_drops": 0.0
+ },
+ "poor/codel": {
+  "pdr": 37.46,
+  "delay_ms": 3136.4,
+  "jitter_ms": 15.25,
+  "queue_drops": 602.0
+ }
+}

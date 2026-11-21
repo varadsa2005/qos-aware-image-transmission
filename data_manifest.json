@@ -1,0 +1,1223 @@
+{
+ "note": "Every file used for the reported results, with its source and SHA-256.",
+ "files": [
+  {
+   "folder": "kodak",
+   "name": "kodim01.png",
+   "bytes": 736501,
+   "sha256": "a56e27cbf5f843c048b6af1d6e090760e9c92fadba88b7dee0205918a37523bd",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim01.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim02.png",
+   "bytes": 617995,
+   "sha256": "4f4b74a79237e311d72cad958237b5f7088d8bce1c82305ebefe1a70e3022dfd",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim02.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim03.png",
+   "bytes": 502888,
+   "sha256": "e25ca1ff2f0c0cb5fdfd5f9b0a0bb21ac4c3de3c84a67f35b09a85d3306249db",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim03.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim04.png",
+   "bytes": 637432,
+   "sha256": "e3b946107c5d3441c022f678d0c3caf1e224d81b1604ba840a4f88e562de61aa",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim04.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim05.png",
+   "bytes": 785610,
+   "sha256": "10349e963c5c813d327852f82c1795fa4148d69fedffc4c589bee458e3ac3d53",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim05.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim06.png",
+   "bytes": 618959,
+   "sha256": "363510303b715d4cbc384e1ce227e466b613a09e1b71ae985882bf8e7fbd9b18",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim06.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim07.png",
+   "bytes": 566322,
+   "sha256": "b77d3f006f42414bb242222e0482e750c0fb9e5ee8d4bed2f6f11c5605fe54a4",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim07.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim08.png",
+   "bytes": 788470,
+   "sha256": "ba23983c76b4832ee0e8af0592664756841a16779acd69f792e268fb6d13d6e7",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim08.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim09.png",
+   "bytes": 582899,
+   "sha256": "6a4361c2fc194feb4edaa9f9a4a0620fb9943e460ac7fdf037fb0f6dd6607a7d",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim09.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim10.png",
+   "bytes": 593463,
+   "sha256": "9dfb70f5867c29ff9ed6313683f19b3d867849e40fbc0c4c54a4a89df341cf23",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim10.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim11.png",
+   "bytes": 621023,
+   "sha256": "7936814b58b5387fce2e4e2488b4ec830dadd95fa9520f358ddb30990b50f2b6",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim11.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim12.png",
+   "bytes": 531024,
+   "sha256": "d78c37c2f04f23761ed2367dd77e2db584ddd4c3950833fecf89f199a8126980",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim12.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim13.png",
+   "bytes": 822712,
+   "sha256": "bc34a3ce58dea09dce1704c997171602de90cb34d0c8503a988b77f473d39b08",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim13.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim14.png",
+   "bytes": 692201,
+   "sha256": "55a94550ff18f3246c4074fd32b77b0c74447c26b6ad274d564d999c0450ba6e",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim14.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim15.png",
+   "bytes": 612582,
+   "sha256": "7538cbb80cb9103606c48b806eae57d56c885c7f90b9b3be70a41160f9cbb683",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim15.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim16.png",
+   "bytes": 534247,
+   "sha256": "a89c7268ccd4718ba424a99fc4643c572cf692ca6eae887185ceb4e9f11d2e54",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim16.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim17.png",
+   "bytes": 602078,
+   "sha256": "37afcc89fbdcb76d9518e04b2fc011027e2f4cd14b3b2f83cefd721641a47c5b",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim17.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim18.png",
+   "bytes": 780947,
+   "sha256": "1a9258c365988961d87a0598725b609139c303ad48a5aad6c503c3b1a87849aa",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim18.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim19.png",
+   "bytes": 671476,
+   "sha256": "b7450b264b1b0a411390d8931b112c27905a992520fc90569dc4b920aa32bbdc",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim19.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim20.png",
+   "bytes": 492462,
+   "sha256": "3b46c71e3b92a563820ba32936be8330c586c41f938efd94be938386aae4328a",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim20.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim21.png",
+   "bytes": 637051,
+   "sha256": "ac958597c82073f6bb65129c68f72b651db5b9efd82e11547d07350214bc268b",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim21.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim22.png",
+   "bytes": 701970,
+   "sha256": "1cee58eb1f2d9c7ebb254d208a03c783ce6cf2c4d8c2cf45e235dd23b4ce1b29",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim22.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim23.png",
+   "bytes": 557596,
+   "sha256": "e3111a2fd4da24af15d6459ef9eacfe54106b38e27b4a21821b75c3f5d2d5baf",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim23.png"
+  },
+  {
+   "folder": "kodak",
+   "name": "kodim24.png",
+   "bytes": 706397,
+   "sha256": "1071c68372cc5a01435c2c225a5cf7d4bb803846ec08bb6b3d6721b156d7cb96",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Set24/kodim24.png"
+  },
+  {
+   "folder": "val20",
+   "name": "00081.bmp",
+   "bytes": 480054,
+   "sha256": "3f461cb8fc4914f363bfa969e20537797e28cc1d2fa7a73b0e257b1b917805cb",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/00081.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "001.png",
+   "bytes": 556067,
+   "sha256": "75507e11997ce92181f9016a952d9601b3c8b3e1fb988d2581ed0808bfb70606",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/001.png"
+  },
+  {
+   "folder": "val20",
+   "name": "002.png",
+   "bytes": 427067,
+   "sha256": "420ff87642e7f0aac0febd942042db8142ee3eacbe5f924071ce92af168d41f7",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/002.png"
+  },
+  {
+   "folder": "val20",
+   "name": "00246.bmp",
+   "bytes": 632014,
+   "sha256": "d7744a60f5dca4a94f44b95ffd01765e08f7735639bfb0c05716d9f85d78ad25",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/00246.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "003.png",
+   "bytes": 416509,
+   "sha256": "c3ef6ac51fc314153861c1f18392a52893afccdccc69b3232e91e79c44e2a3e5",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/003.png"
+  },
+  {
+   "folder": "val20",
+   "name": "00371.bmp",
+   "bytes": 600054,
+   "sha256": "d2499a120eb63038f6aefd30c5bd01818cf46215b90e14b772aa33355a4188b6",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/00371.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "004.png",
+   "bytes": 498815,
+   "sha256": "33429693934f2d98bbfa0a6427868e289c510b075b0b6d74cb14dcd867607d5a",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/004.png"
+  },
+  {
+   "folder": "val20",
+   "name": "00474.bmp",
+   "bytes": 658614,
+   "sha256": "d169d1ee87eee4603f069955146af847f4d73ea54d055a65ab00773a57e5628b",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/00474.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "005.png",
+   "bytes": 381787,
+   "sha256": "455a53548792f8b20a6033a518b1294b51563ba1b882ca1e2f2726cee2bddf47",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/005.png"
+  },
+  {
+   "folder": "val20",
+   "name": "00546.bmp",
+   "bytes": 499554,
+   "sha256": "86df0025180d85b5888ddceea4cec1e421724f9caed3407d583a0346700e7c7a",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/00546.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "00563.bmp",
+   "bytes": 583210,
+   "sha256": "2e9d2525db84f0b8458c0c826deea02e9bbd0d94a2938d66a40e039e7a14dd21",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/00563.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "006.png",
+   "bytes": 460767,
+   "sha256": "6d58f14be09606f573c2f540184b792cd088eefbe6cf30227d1e9e775fa391d5",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/006.png"
+  },
+  {
+   "folder": "val20",
+   "name": "00870.bmp",
+   "bytes": 1104294,
+   "sha256": "4fd3daf9efc9b68f475f8dcd9ab57f08ea95893e6e5b08d7413e092736299242",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/00870.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "01027.bmp",
+   "bytes": 638074,
+   "sha256": "3e9c500e6713b3711c2a8214b46e537c9be0335dcc17e8b78d0e01af0b99a01e",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/01027.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "01052.bmp",
+   "bytes": 938456,
+   "sha256": "398383de791de6e670b9383af4fe1d87136d9af8f416a1953d0b678c2fee5fec",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/01052.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "01084.bmp",
+   "bytes": 397878,
+   "sha256": "9a423d965af6128bbbc838c8caea95257ea5db1beaf8e56c45afca861b11b31b",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/01084.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "01247.bmp",
+   "bytes": 644166,
+   "sha256": "124a741da3d17f84d2ee37860c4a0aacdf322e772454d5395cdacf62f6f8f3d6",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/01247.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "01574.bmp",
+   "bytes": 386726,
+   "sha256": "b91cfa1f983062d8c51e86c0eeeb790edb634485505b519d617767a887151db3",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/01574.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "01796.bmp",
+   "bytes": 1388214,
+   "sha256": "8848c63e376d1b78a0e473bdb34e59c2ba93c38d3c63750fea6b6504482ceb1f",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/01796.bmp"
+  },
+  {
+   "folder": "val20",
+   "name": "04477.bmp",
+   "bytes": 722454,
+   "sha256": "28558f1eccd1248afb7eab21ec532acebffe6063cb133137e802a0627800a850",
+   "url": "https://raw.githubusercontent.com/cszn/IRCNN/HEAD/testsets/Val20/04477.bmp"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "101085.png",
+   "bytes": 338545,
+   "sha256": "728930f013122b3a8dd038efab0792782137962ae7424176d580c87f3c560b6a",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/101085.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "101087.png",
+   "bytes": 203232,
+   "sha256": "9bd21e8887ea1ab4820e8614e42dbfb37ee330716637507e1593d4658c3c253f",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/101087.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "102061.png",
+   "bytes": 234727,
+   "sha256": "8bb146be5bfd09e238e8751877f0bd0e065cab9dda20bc8e9d4e7b30129c94f1",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/102061.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "103070.png",
+   "bytes": 235669,
+   "sha256": "10ac13a2ffac9ede3d065e524df9a8e79c553cc303fe730935b0f29d7884cc90",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/103070.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "105025.png",
+   "bytes": 287235,
+   "sha256": "e4bcac97c8ebb80f7c30b6dafe64577af680709b84f3cd0ec16f30cb72c6e3c8",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/105025.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "106024.png",
+   "bytes": 188121,
+   "sha256": "a5a4cd7adff008fcc97b77cd80d9f27855deabe5f2ad81cb10790c6b9c297ebd",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/106024.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "108005.png",
+   "bytes": 295169,
+   "sha256": "74bd6aea65b7379d19ca3328eca1b09b6937aef28851e5b4457dedb3239bf022",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/108005.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "108070.png",
+   "bytes": 342332,
+   "sha256": "54b222064c9a3bf4b778e6bf8f112b7d9e4a7008d9d4d985c851617c147d5169",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/108070.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "108082.png",
+   "bytes": 263068,
+   "sha256": "dd67d1a1fc44e759e267363b5bc0be5efd95aa1177ab14f9e50170997a63d982",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/108082.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "109053.png",
+   "bytes": 249078,
+   "sha256": "71d3843a9b5a665a848658312a6053e7a7da0af0094317833328e77b77e29f5b",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/109053.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "119082.png",
+   "bytes": 258923,
+   "sha256": "e52de05206c86063b8c93e31402f97fe7942ed5655e3eb6c2e6d7b01de57887d",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/119082.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "12084.png",
+   "bytes": 310706,
+   "sha256": "ae5b4b79fef64795ff2be425d02c9c5d6bdc8480cc9cf381db3ebd7cddcb0d0e",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/12084.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "123074.png",
+   "bytes": 255517,
+   "sha256": "010480676e00fd7f26c34054ef1e7f951396eed6bb32613f0a5ad03057aae4ea",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/123074.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "126007.png",
+   "bytes": 227359,
+   "sha256": "74f0e5610a50552efc8e0f3ccaa48a5b5f92b9de77e560d02d262299396c5bf8",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/126007.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "130026.png",
+   "bytes": 297099,
+   "sha256": "8f3fcd60117b450bf7c3d2648786921e5cd315954880dfb0e3e089d05637f276",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/130026.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "134035.png",
+   "bytes": 315506,
+   "sha256": "ed5d90e93b19e0eb7103c6a999553c2e36259e66f5013c674b5c11ef18bca321",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/134035.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "14037.png",
+   "bytes": 188067,
+   "sha256": "b912eafbb74564b251bcefa3bb621c163ada16bb4073ec3e71e4507cae076da3",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/14037.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "143090.png",
+   "bytes": 181951,
+   "sha256": "5f853e0883c7321fae3276a97799ce8a109bc87d770e67f480d9bff681bae4ce",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/143090.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "145086.png",
+   "bytes": 285075,
+   "sha256": "bd4f523763889685ee9c992aa80cb319dcb707a632e3f6ff51be95dce3d7e9de",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/145086.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "147091.png",
+   "bytes": 267723,
+   "sha256": "302df626c225bc8841c0176a5ec7d3f25fc52875f3c9ab37330a89ea0f241429",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/147091.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "148026.png",
+   "bytes": 335488,
+   "sha256": "c960466c058ebe25728225226974d79eccd60399b08cf0efd6648bae7696153f",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/148026.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "148089.png",
+   "bytes": 321678,
+   "sha256": "dc7fa80ec7404af0937d2e2fd2378ee02aff2185d7e6e68b5d2758e818d14abe",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/148089.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "157055.png",
+   "bytes": 273373,
+   "sha256": "1502d3f4c8839b08765b19dec1c264f5a3234f02f7bbff2d48b998003da7706a",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/157055.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "159008.png",
+   "bytes": 287650,
+   "sha256": "d7c1aa98313e6b96b92af9828a34c90ea0f51502693772af1dbed9c950e0f3b8",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/159008.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "160068.png",
+   "bytes": 217257,
+   "sha256": "1ff3b5dbbfbd1d014fba184cf9ed82e881bb8727418dcea10c3e1d84e65bf880",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/160068.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "16077.png",
+   "bytes": 294652,
+   "sha256": "91f622fd634ea20ed3fec00062650379839e24d3943f10cbbd6c97e262a127db",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/16077.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "163085.png",
+   "bytes": 254548,
+   "sha256": "1f58f5cd31c00334e38d14264fceef114fb7d958187ded82bf09f19f894adddd",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/163085.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "167062.png",
+   "bytes": 171325,
+   "sha256": "6ce71248c20d35bd59c10c8623d18502005b231b6430a5b967b859edb4bed101",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/167062.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "167083.png",
+   "bytes": 352647,
+   "sha256": "59878a27cd05fab3b2c629cfaa5243b44ecc8352c2969660a6363cd78c7530b7",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/167083.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "170057.png",
+   "bytes": 263968,
+   "sha256": "5507d8205148540d172dd40aa0c1fc07298d73351dd18a8980ff0d033f62d89f",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/170057.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "175032.png",
+   "bytes": 389031,
+   "sha256": "818c0249759eac78fb933c1f35e72b9358bd2c2902d8db0ef5aaf88e8ce1c78f",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/175032.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "175043.png",
+   "bytes": 330491,
+   "sha256": "661b9deb5cbb956c18a6298b53d4a188584103bdeff4cefd415c858d094e51da",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/175043.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "182053.png",
+   "bytes": 252740,
+   "sha256": "3543814626f50cba23ea39cfc8449160bd5e9d23ce79427e2fa0dbedf51529ff",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/182053.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "189080.png",
+   "bytes": 199914,
+   "sha256": "a0561b8cdaf074a4461a1d7d509ae11851df81d8b5e78d622c35a0e763a1f878",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/189080.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "19021.png",
+   "bytes": 293128,
+   "sha256": "0eb3719f03f6d64bb855749b3631d86329652f6f585faf367a7f1b8d1c6a38c6",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/19021.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "196073.png",
+   "bytes": 262866,
+   "sha256": "f46048c149e2246b731e07cc1d8b828d8a7c4e24efbe83f8cb1671a50da4cacb",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/196073.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "197017.png",
+   "bytes": 270765,
+   "sha256": "bb584785dccca1bac843df70ce85cd9c7f2e219d013612ceac1e7c4632f70eb0",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/197017.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "208001.png",
+   "bytes": 290254,
+   "sha256": "d9b7a3318a4d3d28a51cc1dd89ba8f6b5e54e99664a30e37c6fa95e9371830f6",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/208001.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "210088.png",
+   "bytes": 237026,
+   "sha256": "d8bc8cc7dacda5b31205ec2acbe79548dbae4acb21dd5ff2c37f3166868410f5",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/210088.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "21077.png",
+   "bytes": 260255,
+   "sha256": "8a25f49a01823055b44800c57710125caf20ba47ef43d63353f3c7cbc7fd2a62",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/21077.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "216081.png",
+   "bytes": 287300,
+   "sha256": "f173dcc973ba2d30e4a339dfb42d3970684d5a5ee2bf94d1d7afba125645c3c0",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/216081.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "219090.png",
+   "bytes": 232111,
+   "sha256": "eae5439a6f090cb855e116349c6d2f0dc75c4b0fc1f321ddbd54108b4a0814bc",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/219090.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "220075.png",
+   "bytes": 252461,
+   "sha256": "cd57b3b126f9df99f9dfdba925f8fe9647997f46b8ca21d56c2cd24e20a2da0c",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/220075.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "223061.png",
+   "bytes": 291846,
+   "sha256": "ce4d5dc962e35de2d8797f4208681b5f677314cb240f2b7523bdc4167bf17a81",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/223061.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "227092.png",
+   "bytes": 176733,
+   "sha256": "527a52bd1cc9bff1ba1306aa0cd2e5360a99a7baae20ecdc6b555517b1dca1d9",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/227092.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "229036.png",
+   "bytes": 339006,
+   "sha256": "551ff3d472c01626ec7d844c8df57395babdc4787d515de69ce4d488aa740dfa",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/229036.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "236037.png",
+   "bytes": 328434,
+   "sha256": "94a9c48c3031f17ea0bb9aa9fa934a64832b130032ce88c2860628f0b7ba9683",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/236037.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "24077.png",
+   "bytes": 251459,
+   "sha256": "227b148322970e2b4321efc94e1155773dd24ed1b83a29e36c26488f9ca56d42",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/24077.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "241004.png",
+   "bytes": 208808,
+   "sha256": "abda35d0064e8fb2ac1250afc7cf59eb68a911fc67166ddf6a07c0c9bc00de26",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/241004.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "241048.png",
+   "bytes": 306679,
+   "sha256": "17e16350f28ad8b730285875d301cd703046e6f4da17ca8beff56853445e0320",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/241048.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "253027.png",
+   "bytes": 290368,
+   "sha256": "bc82f560cd96e36e1931b07a917a3aa2c9f23cd761894496d6040bb2ef10dfb2",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/253027.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "253055.png",
+   "bytes": 208745,
+   "sha256": "dfee71b92b4f9249badb9191cd1809156076fd60a4c06b8201dc0ce901248b60",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/253055.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "260058.png",
+   "bytes": 224357,
+   "sha256": "d2c3752f0eb867ea0716dce082ae7e6e7049c180a5f8ad133896048a0ff51cf2",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/260058.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "271035.png",
+   "bytes": 277662,
+   "sha256": "325d6b06eb92141fa04fe85215a57556a5a5798c4c0069c462af969f6e22e236",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/271035.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "285079.png",
+   "bytes": 316528,
+   "sha256": "570c78b6bc20c0325a09077520631fe338b05b41ea983076fd536cdb9a588563",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/285079.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "291000.png",
+   "bytes": 384907,
+   "sha256": "3922b3013c08df357b62008c76b18999c9fc851ad094944078e0830d2005e6fa",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/291000.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "295087.png",
+   "bytes": 260545,
+   "sha256": "5bb069fca2edacb409074733cc01f60f9eb67f56267e11fc0cee3d94a59d018f",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/295087.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "296007.png",
+   "bytes": 237581,
+   "sha256": "54f5531e29e6ea2edd7faeee8d40a6e7b0c0ebfb9f4ea6bf0d62d097a1b4d418",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/296007.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "296059.png",
+   "bytes": 240830,
+   "sha256": "cef7442078e4816f318f4d4eac94c0edcd7d3abf1adf0a81a22289c3c8822db7",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/296059.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "299086.png",
+   "bytes": 225701,
+   "sha256": "f79e12530418ba5598bcfc630f88214ea9e14d6346aa2241bbd7d7fec2146c75",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/299086.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "300091.png",
+   "bytes": 226528,
+   "sha256": "f2d7452aa683b701384c9b48992941b3776d223f426f47be93a92e7fe50917df",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/300091.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "302008.png",
+   "bytes": 182494,
+   "sha256": "573eb125df61533d3acc52297f39229fdb106490d65363269a0be60fd388552a",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/302008.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "304034.png",
+   "bytes": 326651,
+   "sha256": "3f0eb1020b1c9050597519820000429caacf52156cb76b0dc50ebb47194296cc",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/304034.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "304074.png",
+   "bytes": 325542,
+   "sha256": "4bacdc6cde1965fcabbf6be7cdafd69307bce5fdcaa28cac05933bf587409515",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/304074.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "306005.png",
+   "bytes": 275951,
+   "sha256": "aaff1715bffdf33245181493bb946f6c9243c8a72f3b2eb4db019e8b504aceab",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/306005.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "3096.png",
+   "bytes": 127914,
+   "sha256": "cfb0bf09e2204a8073f0c6bbbf0a2fe9624c9de0709206e0be78843c4b140f09",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/3096.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "33039.png",
+   "bytes": 373141,
+   "sha256": "c120304970c037f44214743b175c28b1b0d5caea1263e78b5fea156aca7cb664",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/33039.png"
+  },
+  {
+   "folder": "cbsd68",
+   "name": "351093.png",
+   "bytes": 291918,
+   "sha256": "f9dc764a64ed52a1abad50d4c1e890d73211d823ed4a440d24d9518d85a2931d",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/CBSD68/351093.png"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "1.tif",
+   "bytes": 753926,
+   "sha256": "bcd4625afae223d5d3f584a06ddfd31efa49b6b5109c8b30da641473b570ad52",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/1.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "10.tif",
+   "bytes": 756880,
+   "sha256": "9b9c1d3f31d6771fd02164bb00f96bcfef8cb7159288e6ad5a638e0ca5119ec2",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/10.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "11.tif",
+   "bytes": 756848,
+   "sha256": "933d28336dcf3a60f306de2c1b30ba31e08679ebd0f45e4c34dec12682d456a4",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/11.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "12.tif",
+   "bytes": 757004,
+   "sha256": "802b2fcf6c8f9e1455042ee973966110704b035b24c8fd431babceca56ebdbf2",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/12.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "13.tif",
+   "bytes": 757002,
+   "sha256": "944a604d609aab0e90596fa1e75a6f0ce2040fc01dc37b0a536ff685b25f0991",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/13.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "14.tif",
+   "bytes": 756870,
+   "sha256": "e0825be5f3095ce352cfb90b926e98aa5fddd2618f73910c3b2e23cf2e086860",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/14.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "15.tif",
+   "bytes": 756686,
+   "sha256": "a0f65704a820f0c9431e81a357d1ad0a8998e93f238f2f81827963286dc8cfe7",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/15.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "16.tif",
+   "bytes": 757004,
+   "sha256": "8927c35e1b331ad71479fe5a15624ee06eec7c44e635c3f82d74cc6adffc5602",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/16.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "17.tif",
+   "bytes": 756984,
+   "sha256": "dae258efd7a6fc34717fa423a784771dda5f5bdd20b29874029077e6d54aebe9",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/17.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "18.tif",
+   "bytes": 756920,
+   "sha256": "450fd784e1c042ade47e8efc9be378b85d4ed3efbb3209ee93e5a633a54f24e2",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/18.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "2.tif",
+   "bytes": 756958,
+   "sha256": "a10ab6554b87af3ef9b042123345e4ca40201db9a3595ba12de90db91c4768ad",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/2.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "3.tif",
+   "bytes": 753750,
+   "sha256": "28cf21bbce11fc4e6b912430ff37ed3e80b4a514bb103c07b9b7ea2ea1e9ffad",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/3.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "4.tif",
+   "bytes": 748756,
+   "sha256": "65b3e43209617cd2c359c03cae88a214c237cf29a2d874f904c2e9d69f90dd82",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/4.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "5.tif",
+   "bytes": 757032,
+   "sha256": "1e5066dcc3a5ed94d54d3f2976c08a01953b3a29642ddb959def635c0e3ab9f6",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/5.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "6.tif",
+   "bytes": 756426,
+   "sha256": "58ba584574f603fa0e174ce2544afb8e9a3f93f174e05462f2737921eafb1d46",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/6.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "7.tif",
+   "bytes": 756940,
+   "sha256": "df66d86b3e1c33c65084c5607c650de207a062b4f23c8eed331cacb17dd82779",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/7.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "8.tif",
+   "bytes": 757236,
+   "sha256": "fd873cad65ab0680c393dd30f400506aa09cffb90df2e82589dd128ec2e84487",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/8.tif"
+  },
+  {
+   "folder": "mcmaster",
+   "name": "9.tif",
+   "bytes": 756920,
+   "sha256": "8b274e2745ed5249c72f884a190bde06901d88a0f162ec40bb23899e8ef9531a",
+   "url": "https://raw.githubusercontent.com/cszn/FFDNet/HEAD/testsets/McMaster/9.tif"
+  },
+  {
+   "folder": "set14",
+   "name": "baboon.bmp",
+   "bytes": 720054,
+   "sha256": "8650f437b5186197a4f09475a685170a3ff619cfb60bd2702b9b07d168a390f2",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/baboon.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "barbara.bmp",
+   "bytes": 1244214,
+   "sha256": "74d78e6e9b2c82a920bba716ef1e133ff79cfbdc5f010ed75023f2f7b5458b68",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/barbara.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "bridge.bmp",
+   "bytes": 263222,
+   "sha256": "9e762cf7a2b2508936458307ab811fce87a9a6df036fbbead35e6d41f9f5cd0d",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/bridge.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "coastguard.bmp",
+   "bytes": 304182,
+   "sha256": "1c33308da91106ba4299d9f451b4d614c542281446062be3b967cb40a1826698",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/coastguard.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "comic.bmp",
+   "bytes": 271526,
+   "sha256": "e3764ad96ea4e9903fc104d99b160577818d3c13d1039c09bc0e205b5a25c592",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/comic.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "face.bmp",
+   "bytes": 228584,
+   "sha256": "c33385916557a2224c4bc296247292b4861f6a9a411a59f453755c99993722e4",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/face.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "flowers.bmp",
+   "bytes": 543054,
+   "sha256": "fb07dd3e1202c2b8f268304ae95f7a126f11d26b034054e1ed216856264178a3",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/flowers.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "foreman.bmp",
+   "bytes": 304182,
+   "sha256": "97574e5993ad5d4490c70cac89b68b24dd7553035e8deec53c6b5195bf17d57c",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/foreman.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "lenna.bmp",
+   "bytes": 786486,
+   "sha256": "ef6754b751398420d22977afbe731c7fcb032dc49547004d4852ec0aa2134ded",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/lenna.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "man.bmp",
+   "bytes": 786486,
+   "sha256": "11a53388b5f697aaa702026395ed576beb18981dd88447dbd193cca4427ee883",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/man.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "monarch.bmp",
+   "bytes": 1179702,
+   "sha256": "174ef56bab333846b511eb60d85be4edd6696271c59a3f80edcb143400827054",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/monarch.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "pepper.bmp",
+   "bytes": 786486,
+   "sha256": "53d9c421dc1e5be18fa01bb18252fb8997663a1e340780e0cecd045240d6eafc",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/pepper.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "ppt3.bmp",
+   "bytes": 1041782,
+   "sha256": "fae917d0709489e864737ab637abd821089fd52d5ec8a4107c46f5ec0a63becd",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/ppt3.bmp"
+  },
+  {
+   "folder": "set14",
+   "name": "zebra.bmp",
+   "bytes": 688214,
+   "sha256": "d563f2b305a4e45a0ecead76344264dcb23396ced723e3f1c5caed30d82df805",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/Set14/zebra.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "bikes.bmp",
+   "bytes": 1179702,
+   "sha256": "92d6ced80de60248eb0248a9b37e35ab2fd1fa4516ba249b62fb53ee60b8ff16",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/bikes.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "building2.bmp",
+   "bytes": 983094,
+   "sha256": "3ca0dd32d728dfcd7cbea9143c27bd61381012d59d120cfa52e8e708ca22ee02",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/building2.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "buildings.bmp",
+   "bytes": 1179702,
+   "sha256": "c293d6bd98f62101368cc0121f29565acf74bd9d8b8602359956d1c1a0eecdb9",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/buildings.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "caps.bmp",
+   "bytes": 1179702,
+   "sha256": "88efb8921d006e1fabf59fd10ab6368cd45e7dd967b92ecb8f5b9a463ba6696c",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/caps.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "carnivaldolls.bmp",
+   "bytes": 894070,
+   "sha256": "95987d74ee5538abbe4f9a35b37830f2f05af22f3282c3fb04e8f4d56850a0a3",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/carnivaldolls.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "cemetry.bmp",
+   "bytes": 908142,
+   "sha256": "1ad007fbd104dc2aeca51f90795b548c4e3b8c98b896ed34ed9838639f8389f2",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/cemetry.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "churchandcapitol.bmp",
+   "bytes": 961574,
+   "sha256": "2acbb0f4b0e6f3d03441dc35959283c31a02f6e63bd94c8ca3495cb8825fff66",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/churchandcapitol.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "coinsinfountain.bmp",
+   "bytes": 983094,
+   "sha256": "ced9f8a400759a929d69e6122c48097219489a861f59af711ebe82f826d7ff97",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/coinsinfountain.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "dancers.bmp",
+   "bytes": 840822,
+   "sha256": "a35a3df3d98d898144ebb0fbd644c3f8ae014ac51bc56aceba095020a56dec3e",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/dancers.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "flowersonih35.bmp",
+   "bytes": 983094,
+   "sha256": "f8620527d5ef1824f8a3e01db5d1759a07c7c23781682557d85898bcbf915228",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/flowersonih35.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "house.bmp",
+   "bytes": 1179702,
+   "sha256": "995fe5b23e89bd11ce23e2481ca1169766d25e6313887c52fd16b68611419593",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/house.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "lighthouse2.bmp",
+   "bytes": 1179702,
+   "sha256": "ee3f2408a34a66d32b17f7802f90ef76b17734f296a050e7e8bb59013d8dc1b0",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/lighthouse2.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "lighthouse3.bmp",
+   "bytes": 1036854,
+   "sha256": "24ef4098a87a1593f21db49efe822307fe9f245055831bb8f6e53550f872ecf3",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/lighthouse3.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "manfishing.bmp",
+   "bytes": 834006,
+   "sha256": "f198fbbf7a5c480e890c6f4c5e7a3e647b5468e91d84dc6b8af11b0c9be95b59",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/manfishing.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "monarch.bmp",
+   "bytes": 1179702,
+   "sha256": "174ef56bab333846b511eb60d85be4edd6696271c59a3f80edcb143400827054",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/monarch.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "ocean.bmp",
+   "bytes": 1179702,
+   "sha256": "0aeeb0b51556bdde39b25d60cdeb018822225c8291217dcd6c3513ced4d517a2",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/ocean.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "paintedhouse.bmp",
+   "bytes": 1179702,
+   "sha256": "9cb3871991e57c0f1a0ca9c1f17dee63fae171881a567ac939c7f349dc8f444d",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/paintedhouse.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "parrots.bmp",
+   "bytes": 1179702,
+   "sha256": "cd937638172d30aeec3c1159ee4eef466c1aea04b92edf45325514ef3bf3cc8a",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/parrots.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "plane.bmp",
+   "bytes": 1179702,
+   "sha256": "a749ebc8d35d0cfbbc623fa2aec4cd408e7ccda064a0fea3c1a914591ca7f83a",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/plane.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "rapids.bmp",
+   "bytes": 1179702,
+   "sha256": "14da8e1ffc9c3d9e5820242659d7d636f085cd43915cf2683f0a33fdd4f0ed22",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/rapids.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "sailing1.bmp",
+   "bytes": 1179702,
+   "sha256": "e1a601fc2edd88edb9ca202e596185342f768edf7f36cdd222c1e50f77f8172f",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/sailing1.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "sailing2.bmp",
+   "bytes": 1036854,
+   "sha256": "0fdf611968983d5f3bdc73b63c19723f8a8c84b2146e99841f69e0369e5ad86c",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/sailing2.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "sailing3.bmp",
+   "bytes": 1036854,
+   "sha256": "87343de0103dc45bab354af9d299888548698f31b10824230d98e5386ddb335b",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/sailing3.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "sailing4.bmp",
+   "bytes": 1179702,
+   "sha256": "1bcbcc7b43cb3c1d528a3d75f24bd3e510091e6051cd466d703f37178f322e34",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/sailing4.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "statue.bmp",
+   "bytes": 1036854,
+   "sha256": "0f41d1a48abd4abd16261327c223f0dec82f67ac865a4c783d29f766cf316d6e",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/statue.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "stream.bmp",
+   "bytes": 1179702,
+   "sha256": "7499bcad06c016f0dbbd291f3e98ec09c699808c0dacfeb200589cb6eac61cd2",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/stream.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "studentsculpture.bmp",
+   "bytes": 957534,
+   "sha256": "af0c90bcee06be5d2042de1f445cf4b828eb9db6eb0c70fb0af6528f332f8465",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/studentsculpture.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "woman.bmp",
+   "bytes": 1036854,
+   "sha256": "9b7fb5ea1a3caeac575099749d4d59d95d3d9316e3cc71ef4466f437f7c409ad",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/woman.bmp"
+  },
+  {
+   "folder": "live1",
+   "name": "womanhat.bmp",
+   "bytes": 1036854,
+   "sha256": "dfe5fd4bb13ecad668399f87efb7c287526957181c7eab44877b02510a54f10f",
+   "url": "https://raw.githubusercontent.com/cszn/DnCNN/HEAD/testsets/LIVE1/womanhat.bmp"
+  },
+  {
+   "folder": "pretrained",
+   "name": "dncnn3.pth",
+   "bytes": 2668897,
+   "sha256": "cef4b4672a121b196a0525453b7091dc457a24b673105b38d623299f06fcc728",
+   "url": "https://github.com/cszn/KAIR/releases/download/v1.0/dncnn3.pth"
+  }
+ ]
+}

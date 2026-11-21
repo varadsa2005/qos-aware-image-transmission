@@ -1,0 +1,21 @@
+{
+ "selected_lambda": 0.3,
+ "new_val_dssim": 0.011429140965143846,
+ "raw_network_test_dssim": {
+  "new": 0.011874161863408122,
+  "old_lam084": 0.012066742975492867
+ },
+ "hybrid_test_dssim": {
+  "new": 0.016370405145242916,
+  "old_lam084": 0.016505268231338383
+ },
+ "new_minus_old": -0.00013486308609546974,
+ "new_better_on": 6,
+ "wilcoxon_p": 0.6697998046875,
+ "new_harm_rate": 0.0,
+ "bits_saved": {
+  "new": 0.13264947737976843,
+  "old_lam084": 0.13163235681423904
+ },
+ "new_dpsnr": 0.27307644438679896
+}

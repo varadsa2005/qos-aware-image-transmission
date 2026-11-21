@@ -1,0 +1,12 @@
+{"bucket": "0_0", "params": {"alpha": 1.3, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 4, "chroma_eps": 400.0}, "dssim": 0.015090192688835987, "dpsnr": -0.06364477965785358, "n_cells": 30}
+{"bucket": "0_1", "params": {"alpha": 1.0, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 4, "chroma_eps": 400.0}, "dssim": 0.01999383568763732, "dpsnr": -0.04446478637396242, "n_cells": 30}
+{"bucket": "0_2", "params": {"alpha": 1.0, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 4, "chroma_eps": 400.0}, "dssim": 0.022331541776657107, "dpsnr": 0.2692655549773189, "n_cells": 30}
+{"bucket": "0_3", "params": {"alpha": 1.0, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 4, "chroma_eps": 400.0}, "dssim": 0.024061463938819035, "dpsnr": 0.5082624714852577, "n_cells": 30}
+{"bucket": "1_0", "params": {"alpha": 1.15, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 4, "chroma_eps": 400.0}, "dssim": 0.016528052588303886, "dpsnr": -0.03230050845520065, "n_cells": 20}
+{"bucket": "1_1", "params": {"alpha": 0.75, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 4, "chroma_eps": 400.0}, "dssim": 0.01606718003749847, "dpsnr": 0.05102911959088985, "n_cells": 20}
+{"bucket": "1_2", "params": {"alpha": 1.0, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 3, "chroma_eps": 100.0}, "dssim": 0.01585997839768728, "dpsnr": 0.37351525867998703, "n_cells": 20}
+{"bucket": "1_3", "params": {"alpha": 1.0, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 3, "chroma_eps": 100.0}, "dssim": 0.011640057961146043, "dpsnr": 0.3270403913198926, "n_cells": 20}
+{"bucket": "2_0", "params": {"alpha": 1.15, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 4, "chroma_eps": 400.0}, "dssim": 0.017998545368512458, "dpsnr": -0.0076822497867967245, "n_cells": 20}
+{"bucket": "2_1", "params": {"alpha": 0.75, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 3, "chroma_eps": 100.0}, "dssim": 0.013981181383132946, "dpsnr": 0.09201171514826215, "n_cells": 20}
+{"bucket": "2_2", "params": {"alpha": 1.0, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 2, "chroma_eps": 25.0}, "dssim": 0.012596875429153437, "dpsnr": 0.6021156524186223, "n_cells": 20}
+{"bucket": "2_3", "params": {"alpha": 0.75, "usm_sigma": 1.0, "usm_amount": 0.0, "chroma_radius": 2, "chroma_eps": 25.0}, "dssim": 0.004473065336545295, "dpsnr": -0.07619965471461754, "n_cells": 20}

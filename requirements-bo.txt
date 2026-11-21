@@ -1,0 +1,4 @@
+# Optional: Bayesian optimisation for the Level-2 study (scripts/optimize_level2.py).  CPU is enough.
+torch==2.15.0
+botorch==0.18.1
+gpytorch==1.15.2

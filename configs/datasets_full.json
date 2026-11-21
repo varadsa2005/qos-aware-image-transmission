@@ -1,0 +1,155 @@
+{
+  "note": "The large-scale plan (research plan, Section 9); every result in RESULTS.md uses the sandbox profile. These sets are too large to fetch automatically: download each from its official page into the folder its glob names under data/ (DIV2K and Flickr2K HR images, COCO 2017 train/val/test, CLIC validation and test, LSDIR under its academic licence), then run  python scripts/prepare_data.py --profile full  and pass --profile full to build_image_cache.py.  Test stages are cumulative: stage 2 adds to stage 1, stage 3 to stage 2.",
+  "sources": {
+    "cbsd68": {
+      "glob": "cbsd68/*",
+      "origin": "lossless"
+    },
+    "mcmaster": {
+      "glob": "mcmaster/*",
+      "origin": "lossless"
+    },
+    "set14": {
+      "glob": "set14/*",
+      "origin": "lossless"
+    },
+    "val20": {
+      "glob": "val20/*",
+      "origin": "lossless"
+    },
+    "div2k_train": {
+      "glob": "div2k/DIV2K_train_HR/*.png",
+      "origin": "lossless"
+    },
+    "flickr2k": {
+      "glob": "flickr2k/Flickr2K_HR/*.png",
+      "origin": "lossless"
+    },
+    "kodak": {
+      "glob": "kodak/*.png",
+      "origin": "lossless"
+    },
+    "coco_train2017": {
+      "glob": "coco/train2017/*.jpg",
+      "origin": "jpeg"
+    },
+    "coco_val2017": {
+      "glob": "coco/val2017/*.jpg",
+      "origin": "jpeg"
+    },
+    "coco_test2017": {
+      "glob": "coco/test2017/*.jpg",
+      "origin": "jpeg"
+    },
+    "lsdir_train": {
+      "glob": "lsdir/train/**/*.png",
+      "origin": "lossless"
+    },
+    "clic_valid": {
+      "glob": "clic/valid/*.png",
+      "origin": "lossless"
+    },
+    "clic_test": {
+      "glob": "clic/test/*.png",
+      "origin": "lossless"
+    },
+    "div2k_valid": {
+      "glob": "div2k/DIV2K_valid_HR/*.png",
+      "origin": "lossless"
+    }
+  },
+  "splits": [
+    {
+      "split": "train",
+      "source": "cbsd68"
+    },
+    {
+      "split": "train",
+      "source": "mcmaster"
+    },
+    {
+      "split": "train",
+      "source": "set14"
+    },
+    {
+      "split": "train",
+      "source": "val20"
+    },
+    {
+      "split": "train",
+      "source": "div2k_train"
+    },
+    {
+      "split": "train",
+      "source": "flickr2k"
+    },
+    {
+      "split": "optimisation",
+      "source": "kodak",
+      "ids": "KODAK_OPT"
+    },
+    {
+      "split": "optimisation",
+      "source": "coco_train2017",
+      "count": 150
+    },
+    {
+      "split": "optimisation",
+      "source": "lsdir_train",
+      "count": 50
+    },
+    {
+      "split": "validation",
+      "source": "coco_train2017",
+      "count": 800
+    },
+    {
+      "split": "validation",
+      "source": "lsdir_train",
+      "count": 100
+    },
+    {
+      "split": "validation",
+      "source": "clic_valid"
+    },
+    {
+      "split": "test",
+      "stage": 1,
+      "source": "coco_val2017"
+    },
+    {
+      "split": "test",
+      "stage": 1,
+      "source": "div2k_valid"
+    },
+    {
+      "split": "test",
+      "stage": 1,
+      "source": "clic_test"
+    },
+    {
+      "split": "test",
+      "stage": 1,
+      "source": "kodak",
+      "ids": "KODAK_HELD_OUT"
+    },
+    {
+      "split": "test",
+      "stage": 2,
+      "source": "coco_test2017",
+      "count": 10000
+    },
+    {
+      "split": "test",
+      "stage": 2,
+      "source": "lsdir_train",
+      "count": 1000
+    },
+    {
+      "split": "test",
+      "stage": 3,
+      "source": "coco_train2017",
+      "count": 35000
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "note": "Image sets reachable from a GitHub-only sandbox.  Splits are listed in priority order: when two images are near-duplicates, the one in the earlier split is kept.",
+  "sources": {
+    "cbsd68":        {"glob": "cbsd68/*", "origin": "lossless"},
+    "mcmaster":      {"glob": "mcmaster/*", "origin": "lossless"},
+    "set14":         {"glob": "set14/*", "origin": "lossless"},
+    "val20":         {"glob": "val20/*", "origin": "lossless"},
+    "kodak":         {"glob": "kodak/*.png", "origin": "lossless"},
+    "bsds500_train": {"glob": "bsds500/train/*.jpg", "origin": "jpeg"},
+    "bsds500_val":   {"glob": "bsds500/val/*.jpg", "origin": "jpeg"},
+    "bsds500_test":  {"glob": "bsds500/test/*.jpg", "origin": "jpeg"},
+    "coco128":       {"glob": "coco128/*.jpg", "origin": "jpeg"},
+    "urban100":      {"glob": "urban100/*.png", "origin": "lossless"}
+  },
+  "splits": [
+    {"split": "train",        "source": "cbsd68"},
+    {"split": "train",        "source": "mcmaster"},
+    {"split": "train",        "source": "set14"},
+    {"split": "train",        "source": "val20"},
+    {"split": "optimisation", "source": "kodak", "ids": "KODAK_OPT"},
+    {"split": "optimisation", "source": "bsds500_train", "count": 20},
+    {"split": "optimisation", "source": "coco128", "count": 20},
+    {"split": "validation",   "source": "bsds500_train", "count": 100},
+    {"split": "validation",   "source": "coco128", "count": 28},
+    {"split": "test",         "source": "kodak", "ids": "KODAK_HELD_OUT"},
+    {"split": "test",         "source": "bsds500_train"},
+    {"split": "test",         "source": "bsds500_val"},
+    {"split": "test",         "source": "bsds500_test"},
+    {"split": "test",         "source": "coco128"},
+    {"split": "test",         "source": "urban100"}
+  ]
+}

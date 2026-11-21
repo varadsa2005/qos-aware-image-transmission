@@ -1,0 +1,121 @@
+{
+ "image_front_settings": 5868,
+ "none_front_settings": 2998,
+ "good": {
+  "joint_front_points": 8394,
+  "designs": {
+   "image front + any transport": {
+    "candidates": 117360,
+    "hv_share": 1.0
+   },
+   "e=none front, any e, any transport": {
+    "candidates": 179880,
+    "hv_share": 1.0
+   },
+   "any image setting, fixed transport (1033 B, 1 retry)": {
+    "candidates": 23478,
+    "hv_share": 0.9871
+   },
+   "image front, fixed transport (today's S1 + team transport)": {
+    "candidates": 5868,
+    "hv_share": 0.9871
+   },
+   "no enhancement (e = none)": {
+    "candidates": 156520,
+    "hv_share": 0.9884
+   },
+   "hybrid only (e = hybrid)": {
+    "candidates": 156520,
+    "hv_share": 0.9207
+   }
+  },
+  "controller": {
+   "setting": "q90 r1.0 hybrid, 1033 B, 1 retry",
+   "expected_ssim": 0.9673,
+   "latency_ms": 2715.2,
+   "wire_bpp": 2.3914,
+   "best_expected_ssim_no_slower_no_more_bits": 0.9677,
+   "min_latency_ms_at_same_or_better_ssim": 2253.7,
+   "min_wire_bpp_at_same_or_better_ssim": 2.3804
+  },
+  "seconds": 66.2
+ },
+ "moderate": {
+  "joint_front_points": 3003,
+  "designs": {
+   "image front + any transport": {
+    "candidates": 117360,
+    "hv_share": 1.0
+   },
+   "e=none front, any e, any transport": {
+    "candidates": 179880,
+    "hv_share": 0.9999
+   },
+   "any image setting, fixed transport (1033 B, 1 retry)": {
+    "candidates": 23478,
+    "hv_share": 0.8627
+   },
+   "image front, fixed transport (today's S1 + team transport)": {
+    "candidates": 5868,
+    "hv_share": 0.8627
+   },
+   "no enhancement (e = none)": {
+    "candidates": 156520,
+    "hv_share": 0.9848
+   },
+   "hybrid only (e = hybrid)": {
+    "candidates": 156520,
+    "hv_share": 0.9886
+   }
+  },
+  "controller": {
+   "setting": "q70 r0.75 hybrid, 1033 B, 1 retry",
+   "expected_ssim": 0.8408,
+   "latency_ms": 4438.6,
+   "wire_bpp": 0.7417,
+   "best_expected_ssim_no_slower_no_more_bits": 0.895,
+   "min_latency_ms_at_same_or_better_ssim": 2476.2,
+   "min_wire_bpp_at_same_or_better_ssim": 0.4519
+  },
+  "seconds": 16.6
+ },
+ "poor": {
+  "joint_front_points": 1828,
+  "designs": {
+   "image front + any transport": {
+    "candidates": 117360,
+    "hv_share": 1.0
+   },
+   "e=none front, any e, any transport": {
+    "candidates": 179880,
+    "hv_share": 0.9999
+   },
+   "any image setting, fixed transport (1033 B, 1 retry)": {
+    "candidates": 23478,
+    "hv_share": 0.6196
+   },
+   "image front, fixed transport (today's S1 + team transport)": {
+    "candidates": 5868,
+    "hv_share": 0.6196
+   },
+   "no enhancement (e = none)": {
+    "candidates": 156520,
+    "hv_share": 0.9835
+   },
+   "hybrid only (e = hybrid)": {
+    "candidates": 156520,
+    "hv_share": 0.9954
+   }
+  },
+  "controller": {
+   "setting": "q45 r0.5 hybrid, 1033 B, 1 retry",
+   "expected_ssim": 0.6915,
+   "latency_ms": 3480.3,
+   "wire_bpp": 0.2775,
+   "best_expected_ssim_no_slower_no_more_bits": 0.7745,
+   "min_latency_ms_at_same_or_better_ssim": 1692.9,
+   "min_wire_bpp_at_same_or_better_ssim": 0.1452
+  },
+  "seconds": 9.1
+ }
+}

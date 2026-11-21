@@ -1,0 +1,134 @@
+[
+ {
+  "scenario": "good",
+  "image": "hybrid, SSIM 0.80 (q29 r0.66)",
+  "packets": 15,
+  "p_intact": 0.9825,
+  "delivered": 0.9988333333333334,
+  "completion_s": 0.024842200000000064,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.9999850001049991,
+  "intact_t2": 0.9999999850000005
+ },
+ {
+  "scenario": "good",
+  "image": "no repair, SSIM 0.80 (q32 r0.70)",
+  "packets": 17,
+  "p_intact": 0.981,
+  "delivered": 0.9988823529411766,
+  "completion_s": 0.026842200000000066,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.9999830001359988,
+  "intact_t2": 0.9999999830000006
+ },
+ {
+  "scenario": "good",
+  "image": "B4 q75 full size",
+  "packets": 67,
+  "p_intact": 0.929,
+  "delivered": 0.9988805970149254,
+  "completion_s": 0.07684170000000011,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.9999330022109502,
+  "intact_t2": 0.9999999330000041
+ },
+ {
+  "scenario": "good",
+  "image": "B1 q90 full size",
+  "packets": 111,
+  "p_intact": 0.8965,
+  "delivered": 0.9989909909909911,
+  "completion_s": 0.12084220000000014,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.999889006104775,
+  "intact_t2": 0.9999998890000092
+ },
+ {
+  "scenario": "moderate",
+  "image": "hybrid, SSIM 0.80 (q29 r0.66)",
+  "packets": 15,
+  "p_intact": 0.735,
+  "delivered": 0.9803,
+  "completion_s": 0.11315568000000001,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.9940167709149139,
+  "intact_t2": 0.999880006719767
+ },
+ {
+  "scenario": "moderate",
+  "image": "no repair, SSIM 0.80 (q32 r0.70)",
+  "packets": 17,
+  "p_intact": 0.7075,
+  "delivered": 0.9803235294117648,
+  "completion_s": 0.12156660000000001,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.9932217165408654,
+  "intact_t2": 0.9998640087036517
+ },
+ {
+  "scenario": "moderate",
+  "image": "B4 q75 full size",
+  "packets": 67,
+  "p_intact": 0.258,
+  "delivered": 0.9798731343283582,
+  "completion_s": 0.33239189599999996,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.973550713603404,
+  "intact_t2": 0.9994641414794753
+ },
+ {
+  "scenario": "moderate",
+  "image": "B1 q90 full size",
+  "packets": 111,
+  "p_intact": 0.1045,
+  "delivered": 0.9797792792792792,
+  "completion_s": 0.5178832479999999,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.9565627558553451,
+  "intact_t2": 0.9991123906064544
+ },
+ {
+  "scenario": "poor",
+  "image": "hybrid, SSIM 0.80 (q29 r0.66)",
+  "packets": 15,
+  "p_intact": 0.4565,
+  "delivered": 0.9499,
+  "completion_s": 0.3521842559999998,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.9631491936532696,
+  "intact_t2": 0.9981266397366607
+ },
+ {
+  "scenario": "poor",
+  "image": "no repair, SSIM 0.80 (q32 r0.70)",
+  "packets": 17,
+  "p_intact": 0.4155,
+  "delivered": 0.9502647058823529,
+  "completion_s": 0.3858110719999998,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.9583394673674637,
+  "intact_t2": 0.9978771236724552
+ },
+ {
+  "scenario": "poor",
+  "image": "B4 q75 full size",
+  "packets": 67,
+  "p_intact": 0.026,
+  "delivered": 0.9494850746268656,
+  "completion_s": 1.2289942079999991,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.8455992557134996,
+  "intact_t2": 0.9916594534973786
+ },
+ {
+  "scenario": "poor",
+  "image": "B1 q90 full size",
+  "packets": 111,
+  "p_intact": 0.0045,
+  "delivered": 0.9493378378378378,
+  "completion_s": 1.9709596159999987,
+  "aqm_drops": 0.0,
+  "intact_t1": 0.7574123527670453,
+  "intact_t2": 0.9862199588508304
+ }
+]

@@ -1,0 +1,336 @@
+{
+ "reference": {
+  "settings": 23478,
+  "front_points": 5868,
+  "hv": 1.246068835792411,
+  "hv2d": {
+   "none": 1.1275768759004525,
+   "classical": 1.1307923426846522,
+   "hybrid": 1.133827366249647
+  }
+ },
+ "nsga2": {
+  "hv_mean": 1.2371868422347014,
+  "hv_min": 1.2346850324601344,
+  "hv_max": 1.2387315983827478,
+  "hv_rel": 0.9928719880454587,
+  "igd_mean": 0.03080513411330708,
+  "evaluations": 4880
+ },
+ "pso": {
+  "hv_mean": 1.169365009162258,
+  "hv_rel": 0.9384433472478471,
+  "igd_mean": 0.13255140136470117,
+  "evaluations": 4800
+ },
+ "nsga_vs_pso": {
+  "mannwhitney_u": 100.0,
+  "p": 0.00010996888366543106,
+  "cliffs_delta": 1.0
+ },
+ "grids": {
+  "coarse": {
+   "points": 36,
+   "hv": 1.195946957374594,
+   "igd": 0.0592573710325433
+  },
+  "dense": {
+   "points": 540,
+   "hv": 1.2424767535474628,
+   "igd": 0.0041414950942358555
+  },
+  "coarse_rel": 0.9597759955324273,
+  "dense_rel": 0.9971172682104164
+ },
+ "front_shift_bits_saved": {
+  "classical": {
+   "0.70": 0.09028129131835982,
+   "0.75": 0.06810043565954038,
+   "0.80": 0.06674473364098144,
+   "0.85": 0.08464088427504746,
+   "0.90": 0.09330170421304573,
+   "0.95": 0.03618243247431818
+  },
+  "hybrid": {
+   "0.70": 0.14091750785626134,
+   "0.75": 0.13908239906061803,
+   "0.80": 0.14245877845593535,
+   "0.85": 0.14166319489710721,
+   "0.90": 0.13924581383106294,
+   "0.95": 0.09962385610530122
+  }
+ },
+ "picks": [
+  {
+   "label": "Cheapest at SSIM >= 0.80, none",
+   "q": 32,
+   "r": 0.7,
+   "e": "none",
+   "ssim_opt": 0.800586121082306,
+   "bpp_opt": 0.34637375209154936,
+   "ms_opt": 0.7120295200057569
+  },
+  {
+   "label": "Cheapest at SSIM >= 0.80, classical",
+   "q": 40,
+   "r": 0.62,
+   "e": "classical",
+   "ssim_opt": 0.8006977506478629,
+   "bpp_opt": 0.3243094649382462,
+   "ms_opt": 40.4532703199996
+  },
+  {
+   "label": "Cheapest at SSIM >= 0.80, hybrid",
+   "q": 29,
+   "r": 0.66,
+   "e": "hybrid",
+   "ssim_opt": 0.8000081940491995,
+   "bpp_opt": 0.29583995083270664,
+   "ms_opt": 303.04437965600226
+  },
+  {
+   "label": "Cheapest at SSIM >= 0.90, none",
+   "q": 46,
+   "r": 1.0,
+   "e": "none",
+   "ssim_opt": 0.9009733553727468,
+   "bpp_opt": 0.8525844138485823,
+   "ms_opt": 0.10750004000087188
+  },
+  {
+   "label": "Cheapest at SSIM >= 0.90, classical",
+   "q": 39,
+   "r": 1.0,
+   "e": "classical",
+   "ssim_opt": 0.9006518636147183,
+   "bpp_opt": 0.7704846117164852,
+   "ms_opt": 38.740168879999146
+  },
+  {
+   "label": "Cheapest at SSIM >= 0.90, hybrid",
+   "q": 36,
+   "r": 1.0,
+   "e": "hybrid",
+   "ssim_opt": 0.9011254243055979,
+   "bpp_opt": 0.731704041491702,
+   "ms_opt": 291.0933877000065
+  },
+  {
+   "label": "Cheapest at SSIM >= 0.82 (0.02 margin), none",
+   "q": 42,
+   "r": 0.7,
+   "e": "none",
+   "ssim_opt": 0.8201043160756429,
+   "bpp_opt": 0.40884739928561675,
+   "ms_opt": 0.732427359995711
+  },
+  {
+   "label": "Cheapest at SSIM >= 0.82 (0.02 margin), hybrid",
+   "q": 31,
+   "r": 0.71,
+   "e": "hybrid",
+   "ssim_opt": 0.8200477216641108,
+   "bpp_opt": 0.3484688505246426,
+   "ms_opt": 291.37359596699446
+  },
+  {
+   "label": "Max SSIM within 500 ms processing",
+   "q": 95,
+   "r": 1.0,
+   "e": "hybrid",
+   "ssim_opt": 0.9781526048978169,
+   "bpp_opt": 3.342592366536458,
+   "ms_opt": 280.8952553000026
+  },
+  {
+   "label": "Knee of the hybrid front",
+   "q": 30,
+   "r": 1.0,
+   "e": "hybrid",
+   "ssim_opt": 0.8914842943350474,
+   "bpp_opt": 0.6599161783854167,
+   "ms_opt": 298.3371229000234
+  }
+ ],
+ "baselines": [
+  {
+   "name": "B1 High quality",
+   "q": 90,
+   "r": 1.0,
+   "ssim_opt": 0.9652678410212199,
+   "bpp_opt": 2.30809326171875,
+   "hybrid_q": 89,
+   "hybrid_r": 1.0,
+   "hybrid_ssim": 0.9660386556386948,
+   "hybrid_bpp": 2.218072424745853,
+   "bits_saved": 0.03900225284045156
+  },
+  {
+   "name": "B2 Low bandwidth",
+   "q": 30,
+   "r": 0.5,
+   "ssim_opt": 0.7293932616710663,
+   "bpp_opt": 0.1931477864583333,
+   "hybrid_q": 27,
+   "hybrid_r": 0.48,
+   "hybrid_ssim": 0.7294365813732147,
+   "hybrid_bpp": 0.16748620629397754,
+   "bits_saved": 0.13285982011443653
+  },
+  {
+   "name": "B3 Balanced",
+   "q": 60,
+   "r": 0.75,
+   "ssim_opt": 0.8569082041581473,
+   "bpp_opt": 0.582523553477125,
+   "hybrid_q": 21,
+   "hybrid_r": 0.97,
+   "hybrid_ssim": 0.8570805746714274,
+   "hybrid_bpp": 0.487438131603266,
+   "bits_saved": 0.16323017551185237
+  },
+  {
+   "name": "B4 Naive UDP",
+   "q": 75,
+   "r": 1.0,
+   "ssim_opt": 0.9381097853183746,
+   "bpp_opt": 1.3794090785074336,
+   "hybrid_q": 70,
+   "hybrid_r": 1.0,
+   "hybrid_ssim": 0.9382127205530801,
+   "hybrid_bpp": 1.2269816080729166,
+   "bits_saved": 0.11050200611949612
+  }
+ ],
+ "optimizer_configs": [
+  {
+   "method": "NSGA-II high-fidelity (120 x 100)",
+   "evaluations": 12120,
+   "hv_mean": 1.2392272992029894,
+   "hv_sd": 0.0011092156691707479,
+   "igd_mean": 0.025464531039378797,
+   "hv_rel": 0.994509503493785
+  },
+  {
+   "method": "NSGA-II default (80 x 60)",
+   "evaluations": 4880,
+   "hv_mean": 1.2371868422347014,
+   "hv_sd": 0.0011834188670310974,
+   "igd_mean": 0.03080513411330708,
+   "hv_rel": 0.9928719880454587
+  },
+  {
+   "method": "NSGA-II pilot (20 x 10)",
+   "evaluations": 220,
+   "hv_mean": 1.2130052468282535,
+   "hv_sd": 0.007896839353632442,
+   "igd_mean": 0.05084600537303655,
+   "hv_rel": 0.973465680214102
+  },
+  {
+   "method": "PSO default (50 x 100 x 5)",
+   "evaluations": 25000,
+   "hv_mean": 1.1693723495697856,
+   "hv_sd": 3.545753698428631e-05,
+   "igd_mean": 0.13254994653384777,
+   "hv_rel": 0.9384492381001954
+  },
+  {
+   "method": "PSO budget-matched (20 x 48 x 5)",
+   "evaluations": 4800,
+   "hv_mean": 1.169365009162258,
+   "hv_sd": 3.09498756547437e-05,
+   "igd_mean": 0.13255140136470117,
+   "hv_rel": 0.9384433472478471
+  }
+ ],
+ "baseline_tests": [
+  {
+   "reference": "B1 High quality, no enhancement",
+   "recommended": "B1 High quality quality via hybrid",
+   "shapiro_p": 0.3456409068523364,
+   "test": "paired t-test",
+   "p": 1.0191366258808074e-10,
+   "bits_saved": 0.06068040071974312,
+   "dssim": -0.000429682788394749,
+   "fewer_bits_on": 14,
+   "n": 14,
+   "p_holm": 6.114819755284845e-10
+  },
+  {
+   "reference": "B2 Low bandwidth, no enhancement",
+   "recommended": "B2 Low bandwidth quality via hybrid",
+   "shapiro_p": 0.020371749345204235,
+   "test": "Wilcoxon",
+   "p": 0.0001220703125,
+   "bits_saved": 0.13367242502248555,
+   "dssim": -0.00209369120143709,
+   "fewer_bits_on": 14,
+   "n": 14,
+   "p_holm": 0.0001220703125
+  },
+  {
+   "reference": "B3 Balanced, no enhancement",
+   "recommended": "B3 Balanced quality via hybrid",
+   "shapiro_p": 0.3660793338926968,
+   "test": "paired t-test",
+   "p": 2.4599274166931247e-08,
+   "bits_saved": 0.20684364357113028,
+   "dssim": -0.011406183242797843,
+   "fewer_bits_on": 14,
+   "n": 14,
+   "p_holm": 9.839709666772499e-08
+  },
+  {
+   "reference": "B4 Naive UDP, no enhancement",
+   "recommended": "B4 Naive UDP quality via hybrid",
+   "shapiro_p": 0.2734094237561442,
+   "test": "paired t-test",
+   "p": 1.6452207854173518e-08,
+   "bits_saved": 0.09476750870464534,
+   "dssim": 0.0003264574777512297,
+   "fewer_bits_on": 14,
+   "n": 14,
+   "p_holm": 8.226103927086759e-08
+  },
+  {
+   "reference": "Cheapest at SSIM >= 0.80, none",
+   "recommended": "Cheapest at SSIM >= 0.80, hybrid",
+   "shapiro_p": 0.0743894008260716,
+   "test": "paired t-test",
+   "p": 3.3464600334401375e-08,
+   "bits_saved": 0.1412598854649577,
+   "dssim": -0.0004718005657196045,
+   "fewer_bits_on": 14,
+   "n": 14,
+   "p_holm": 1.0039380100320413e-07
+  },
+  {
+   "reference": "Cheapest at SSIM >= 0.90, none",
+   "recommended": "Cheapest at SSIM >= 0.90, hybrid",
+   "shapiro_p": 0.2843164622777955,
+   "test": "paired t-test",
+   "p": 6.908889704639454e-08,
+   "bits_saved": 0.14173101592172455,
+   "dssim": -0.00086549492109389,
+   "fewer_bits_on": 14,
+   "n": 14,
+   "p_holm": 1.3817779409278907e-07
+  }
+ ],
+ "surrogate_validation": {
+  "points": 40,
+  "ssim_mae": {
+   "none": 0.0026669199417034745,
+   "classical": 0.0030437111308177474,
+   "hybrid": 0.0021660027951002025
+  },
+  "ssim_max": {
+   "none": 0.023601351380348135,
+   "classical": 0.02174109518527989,
+   "hybrid": 0.02162863334019982
+  },
+  "bpp_rel_err_mean": 0.016924815655832877,
+  "bpp_rel_err_max": 0.12391857382087057
+ }
+}

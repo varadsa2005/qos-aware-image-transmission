@@ -1,0 +1,16 @@
+experiment_file,scenario,bandwidth_mbps,link_delay_ms,error_probability_percent,packets_transmitted,packets_received,packets_lost,pdr_percent,plr_percent,average_delay_ms,average_jitter_ms,throughput_mbps
+good_run1.txt,good,10.0,10.0,0.1,1000,1000,0,100.0,0.0,10.8432,0.0,8.334
+good_run2.txt,good,10.0,10.0,0.1,1000,998,2,99.8,0.2,10.8432,0.0,8.3173
+good_run3.txt,good,10.0,10.0,0.1,1000,999,1,99.9,0.1,10.8432,0.0,8.3256
+good_run4.txt,good,10.0,10.0,0.1,1000,1000,0,100.0,0.0,10.8432,0.0,8.334
+good_run5.txt,good,10.0,10.0,0.1,1000,998,2,99.8,0.2,10.8432,0.0,8.3173
+moderate_run1.txt,moderate,2.0,50.0,2.0,1000,778,222,77.8,22.2,1276.208,3.028,1.9224
+moderate_run2.txt,moderate,2.0,50.0,2.0,1000,782,218,78.2,21.8,1274.413,3.0124,1.9323
+moderate_run3.txt,moderate,2.0,50.0,2.0,1000,784,216,78.4,21.6,1278.2035,3.0048,1.9372
+moderate_run4.txt,moderate,2.0,50.0,2.0,1000,777,223,77.7,22.3,1273.0318,3.0277,1.9223
+moderate_run5.txt,moderate,2.0,50.0,2.0,1000,780,220,78.0,22.0,1278.6315,3.0202,1.9274
+poor_run1.txt,poor,0.5,100.0,5.0,1000,378,622,37.8,62.2,3084.5868,15.064,0.4682
+poor_run2.txt,poor,0.5,100.0,5.0,1000,378,622,37.8,62.2,3108.1553,15.064,0.4682
+poor_run3.txt,poor,0.5,100.0,5.0,1000,377,623,37.7,62.3,3100.5232,15.1041,0.4669
+poor_run4.txt,poor,0.5,100.0,5.0,1000,376,624,37.6,62.4,3104.7082,15.1444,0.4657
+poor_run5.txt,poor,0.5,100.0,5.0,1000,373,627,37.3,62.7,3091.1825,15.2239,0.462

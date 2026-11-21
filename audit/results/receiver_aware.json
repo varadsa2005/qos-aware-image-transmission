@@ -1,0 +1,34 @@
+{
+ "unaware_front_settings": 813,
+ "aware_front_settings": 805,
+ "targets": {
+  "0.8": {
+   "bpp_receiver_unaware": 0.2958,
+   "bpp_receiver_aware": 0.2958,
+   "bits_saved_pct": 0.0,
+   "unaware_setting": "q29 r0.66",
+   "aware_setting": "q29 r0.66"
+  },
+  "0.85": {
+   "bpp_receiver_unaware": 0.4587,
+   "bpp_receiver_aware": 0.4572,
+   "bits_saved_pct": 0.33,
+   "unaware_setting": "q42 r0.75",
+   "aware_setting": "q36 r0.79"
+  },
+  "0.9": {
+   "bpp_receiver_unaware": 0.7317,
+   "bpp_receiver_aware": 0.7317,
+   "bits_saved_pct": 0.0,
+   "unaware_setting": "q36 r1.00",
+   "aware_setting": "q36 r1.00"
+  },
+  "0.95": {
+   "bpp_receiver_unaware": 1.5508,
+   "bpp_receiver_aware": 1.5508,
+   "bits_saved_pct": 0.0,
+   "unaware_setting": "q80 r1.00",
+   "aware_setting": "q80 r1.00"
+  }
+ }
+}

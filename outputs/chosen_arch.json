@@ -1,0 +1,10 @@
+{
+ "config": "D6-C16",
+ "arch": {
+  "s": 1,
+  "D": 6,
+  "C": 16
+ },
+ "best_val": 0.008443294536499757,
+ "rule": "cheapest config within 10% of the best validation gain at an equal 600-step budget"
+}

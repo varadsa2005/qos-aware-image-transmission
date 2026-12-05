@@ -7,7 +7,7 @@ export NS3_DIR
 
 # ------------------------------------------------------------------------------- transmission system
 .PHONY: quick check ns3 demo-e2e report reproduce data more-data tables image-cache level1 validate transport \
-        slicenet repair e2e level2 limits metrics tcp
+        slicenet repair e2e level2 limits metrics tcp png j2k
 quick: check test demo-e2e report
 check:       ; $(PY) scripts/check_setup.py
 ns3:         ; cp scratch/qos-image-arq.cc $(NS3_DIR)/scratch/ && cd $(NS3_DIR) && ./ns3 build qos-image-arq
@@ -26,6 +26,8 @@ level2:      ; for n in poor unstable moderate; do $(PY) scripts/optimize_level2
 limits:      ; $(PY) scripts/experiment_limits.py                # L1, L2: measured link (probe + passive) and per-image bit budget
 metrics:     ; $(PY) scripts/experiment_metrics.py               # L3: receiver study under MS-SSIM, GMSD (and LPIPS if installed)
 tcp:         ; $(PY) scripts/experiment_tcp.py                   # UDP selective repeat vs TCP (10 TCP configurations), transport and end to end
+png:         ; $(PY) scripts/experiment_png.py                   # PNG / WebP-lossless vs JPEG, and a switch that sends lossless when it fits the deadline
+j2k:         ; $(PY) scripts/experiment_j2k.py                   # upgrade: JPEG 2000 as a second codec (budget, bits free, D/2), about 12 minutes
 reproduce: data more-data tables image-cache level1 validate transport slicenet repair e2e limits metrics tcp level2 report
 
 # ------------------------------------------------------------------------------- receiver-side enhancement study

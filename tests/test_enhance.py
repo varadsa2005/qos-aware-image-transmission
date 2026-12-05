@@ -80,3 +80,34 @@ def test_perceptual_measures():
     out = P.restore_baseline(dec, (img.shape[1], img.shape[0]))
     assert abs(Q.ms_ssim(img, img) - 1.0) < 1e-9 and Q.gmsd(img, img) < 1e-9
     assert 0.5 < Q.ms_ssim(img, out) < 1.0 and Q.gmsd(img, out) > 0.01
+
+
+def test_jpeg2000_codec():
+    """JPEG 2000 path: sizes fall as the compression ratio grows, the decode is full size, and at the same bits it
+    beats plain JPEG on this image (the reason it was added; colour transform on)."""
+    from smartqos_dl import j2k as K
+    img = P.load_rgb(C.kodak_path(C.KODAK_OPT[0]))
+    sz = K.image_sizes(img)
+    assert sz.shape == (len(K.KG), len(K.RG)) and (np.diff(sz[:, 0]) < 0).all()
+    ss, _, nb, _ = K.score(img, 32, 1.0)
+    out = K.decode(K.encode(img, 32, 1.0), (img.shape[1], img.shape[0]))
+    assert out.shape == img.shape and 0.5 < ss < 1.0
+    bpp = nb * 8 / (img.shape[0] * img.shape[1])
+    best_jpeg = max(P.ssim_rgb(img, P.upscale(P.transmit(img, q, 1.0)[1], (img.shape[1], img.shape[0])))
+                    for q in range(5, 100, 5) if len(P.transmit(img, q, 1.0)[0]) * 8 / (img.shape[0] * img.shape[1]) <= bpp)
+    assert ss > best_jpeg
+
+
+def test_codec_entry_point():
+    """The upgrade's sender entry point: JPEG 2000 by default, JPEG on request, a bad name refused."""
+    import pytest
+    from smartqos_dl import j2k as K, systems as S
+    if not (C.OUT / "level1" / "summary.json").exists():
+        pytest.skip("needs the transfer tables (make level1)")
+    img = P.load_rgb(C.kodak_path(C.KODAK_OPT[0]))
+    ctx = S.context_of("poor")
+    assert K.DEFAULT_CODEC == "j2k" and K.choose(img, ctx, deadline_ms=2150)["codec"] == "j2k"
+    assert K.choose(img, ctx, deadline_ms=2150, codec="jpeg")["codec"] == "jpeg"
+    assert K.choose(img, ctx, deadline_ms=2150, codec="auto")["codec"] in ("jpeg", "j2k")
+    with pytest.raises(ValueError):
+        K.choose(img, ctx, codec="png")

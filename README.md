@@ -83,6 +83,15 @@ In short: at the team system's own deadline and bit budget, the proposed system 
 
 Full tables, figures and the cost of every experiment: [RESULTS.md](RESULTS.md).
 
+**Upgrade: JPEG 2000** (`make j2k`, [docs/JPEG2000_UPGRADE.md](docs/JPEG2000_UPGRADE.md)).
+- At the same per-image bit budget, sending JPEG 2000 instead of JPEG raised mean SSIM on all 10 networks:
+  +0.005 to +0.018, with the interval above zero on 8. It also used 0-11% fewer bits. At half the deadline it lost 0.021 on Congested.
+- With bits free, the gain is +0.16 and +0.21 SSIM on the two slowest links, because more images arrive in time.
+  On Unseen B it lost 0.07.
+- The sender's entry point is `j2k.choose(img, context, ..., codec="j2k")`. JPEG 2000 is the default, `codec="jpeg"` keeps the
+  original JPEG + QRNet path for receivers that cannot open JPEG 2000, and `codec="auto"` picks per image (measured weaker than always JPEG 2000).
+- `python scripts/demo_e2e.py --network poor` now adds a JPEG 2000 panel at S0's budget (`--codec jpeg` for the original six panels).
+
 **UDP or TCP?** (`make tcp`, [docs/TCP_COMPARISON.md](docs/TCP_COMPARISON.md)).
 - Both transports deliver 99-100% of files. The difference is time.
 - Against stop-and-wait, 8 of 10 TCP configurations were faster in 39 of 40 cells (the other two in 33-34). Most of the gain over the team
@@ -179,6 +188,8 @@ To rerun from scratch (`make reproduce`, in this order):
 | limitations | `make limits` | L1, L2: measured link (probe + passive updates) and per-image bit budget, same 60 images x 4 seeds x 10 networks | 10 min |
 | quality measures | `make metrics` | L3: receiver study re-scored with MS-SSIM and GMSD (and LPIPS if installed) | 10 min |
 | UDP or TCP | `make tcp` | selective repeat vs 10 TCP configurations: transport (4 sizes x 10 networks x 100 runs), end to end (60 images x 4 seeds x 10 networks), equal-bits and half-deadline checks | 15 min |
+| PNG or JPEG | `make png` | PNG and WebP-lossless against JPEG, and a switch that sends lossless when it fits the deadline (60 images x 4 seeds x 10 networks, at D and D/2) | 3 min |
+| JPEG 2000 upgrade | `make j2k` | JPEG 2000 as a second codec, chosen with the same rule, tables and transport: budget, bits free and half deadline (60 images x 4 seeds x 10 networks) | 12 min |
 | report | `make report` | RESULTS.md and `outputs/figures/fig_*.png` | 1 min |
 
 Times are for a 2-vCPU cloud machine; an 8-core laptop is about 3 times faster. Every script prints what it

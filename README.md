@@ -1,5 +1,8 @@
 # Smart QoS: QoS-aware image transmission
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25448189.svg)](https://doi.org/10.5281/zenodo.25448189)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Send a photo over a bad network and get the best picture you can by a deadline. The sender chooses the JPEG
 quality *q*, the resize ratio *r*, how the file is cut into packets and how it is retransmitted; the receiver
 repairs what arrived and enhances it. Every choice is scored end to end: the image is sent through an NS-3
@@ -282,3 +285,30 @@ deadline by the throughput ratio and the extra round trip; it never loosens it.
 Details of the three fixes: [docs/LIMITATIONS_ADDRESSED.md](docs/LIMITATIONS_ADDRESSED.md).
 
 The team's original networking documentation is in [docs/TEAM_NETWORK_README.md](docs/TEAM_NETWORK_README.md).
+
+
+## Citation and Archival Record
+
+SmartQoS is archived on Zenodo with a permanent DOI.
+
+- **Project:** SmartQoS: QoS-Aware Image Transmission
+- **Version:** 1.0.0
+- **Release date:** December 20, 2026
+- **Version DOI:** [10.5281/zenodo.25448190](https://doi.org/10.5281/zenodo.25448190)
+- **Concept DOI:** [10.5281/zenodo.25448189](https://doi.org/10.5281/zenodo.25448189)
+- **License:** MIT
+
+### Authors
+
+1. Varad Sanjay Arsude
+2. Akshat Agrawal
+3. Naveen Mittal
+4. Aditya Raj
+
+### How to Cite
+
+If you use this software in your research, please cite the archived version:
+
+Arsude, V. S., Agrawal, A., Mittal, N., & Raj, A. (2026). *SmartQoS: QoS-Aware Image Transmission* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25448190
+
+The `CITATION.cff` file is also provided in the repository for machine-readable citation metadata.

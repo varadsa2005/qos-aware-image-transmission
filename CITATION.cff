@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it."
+title: "SmartQoS: QoS-Aware Image Transmission"
+version: 1.0.0
+date-released: 2026-12-20
+type: software
+authors:
+  - family-names: Arsude
+    given-names: Varad Sanjay
+  - family-names: Agrawal
+    given-names: Akshat
+  - family-names: Mittal
+    given-names: Naveen
+  - family-names: Raj
+    given-names: Aditya
+license: MIT
